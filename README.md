@@ -45,7 +45,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 2 | [Don't die slowly](book/02-dont-die-slowly.md) | Translated |
 | 3 | [Don't waste energy](book/03-dont-waste-energy.md) | Translated |
 | 4 | [Don't waste time](book/04-dont-waste-time.md) | Translated |
-| 5 | Don't waste money | Not yet translated |
+| 5 | [Don't waste money](book/05-dont-waste-money.md) | Translated |
 | 6 | The reverse list: things that look like good value but aren't | Not yet translated |
 | 7 | How to get by when you have no money | Not yet translated |
 | 8 | Don't sink yourself | Not yet translated |

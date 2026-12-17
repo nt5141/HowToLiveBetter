@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 4 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 5 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -102,6 +102,15 @@ Cross-references keep the original numbering: "see Section 13, item 12 (short ti
 - **Commuting (item 18)**: China's daily travel figure is replaced by HILDA commuting times (4.5 hours a week in 2017; almost 66 minutes a day in mainland capitals). Lease break fees and transfer duty are added to the cost of moving, and the National Employment Standards right to request flexible working arrangements (start and finish times, working from home) is added.
 - **Children and social media (item 15)**: the social media minimum age (under 16, from 10 December 2025) is added to the notes.
 - **Self-help for procrastination (item 13)**: the free WA Centre for Clinical Interventions workbook "Put Off Procrastinating" is added, with a caution that it isn't the material tested in the trial; China's 12356 hotline is replaced by Lifeline and Medicare Mental Health.
+
+## Items in chapter 5 where the Australian picture differs most
+
+- **Tax and super (items 2, 3, 20, 46)**: China's annual tax reconciliation is replaced by lodging a return by 31 October, with 2025–26 and 2026–27 resident rates. China's private pension account is replaced by concessional super contributions (cap $32,500 in 2026–27, 15% contributions tax, LISTO up to $500, preservation and early release rules). The housing provident fund (item 3) and China's self-paid employee pension (item 46) have no Australian equivalent and keep the original with Notes (FHSS scheme and the means-tested Age Pension instead).
+- **Health costs (items 12, 13)**: bulk-bought generics become PBS brand premiums and substitution; China's family health account sharing becomes registering as a family for the PBS and Medicare Safety Nets (2026 PBS thresholds $1,748.20 / $277.20).
+- **Consumer law (items 1, 11, 22, 23, 24, 29, 30, 31, 47, 48)**: Australian Consumer Law guarantees, gift card 3-year expiry, 10-business-day cooling-off for unsolicited sales only (no general change-of-mind right), ACCC was/now pricing guidance, and the Unfair Trading Practices Act 2026 (subscriptions, from 1 July 2027). China's triple and tenfold punitive damages, 7-day no-reason returns, livestream platform disclosure duty and fixed new-car "three guarantees" periods have no equivalent and move to Notes.
+- **Credit, scams and crypto (items 6, 7, 10, 45)**: Scamwatch 2024 losses ($2 billion; investment scams $945 million), ASIC registers, payday loan fee caps, BNPL regulated as credit from 10 June 2025, money-mule penalties, and Moneysmart crypto warnings replace China's regulator rules of thumb and crypto ban (kept as original evidence).
+- **Insurance and banking (items 26, 27, 40 to 44, 49)**: CTP covers injuries only, so third-party property cover replaces China's compulsory insurance limits; Financial Claims Scheme $250,000; insurance in super defaults; Life Insurance Code 30-day cooling-off; hawking ban; AFCA; super death benefit nominations; flex commission ban and add-on insurance deferred sales model.
+- **Statistics replaced**: Queensland lotteries rules (60% prize pool) replace China's lottery figures; Sydney Water's 2026–27 price replaces Beijing's water price. China's game-spending figures and stock-market studies are kept and labelled as China's.
 
 ## Open decisions for later chapters
 
