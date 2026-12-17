@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 5 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 6 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -111,6 +111,19 @@ Cross-references keep the original numbering: "see Section 13, item 12 (short ti
 - **Credit, scams and crypto (items 6, 7, 10, 45)**: Scamwatch 2024 losses ($2 billion; investment scams $945 million), ASIC registers, payday loan fee caps, BNPL regulated as credit from 10 June 2025, money-mule penalties, and Moneysmart crypto warnings replace China's regulator rules of thumb and crypto ban (kept as original evidence).
 - **Insurance and banking (items 26, 27, 40 to 44, 49)**: CTP covers injuries only, so third-party property cover replaces China's compulsory insurance limits; Financial Claims Scheme $250,000; insurance in super defaults; Life Insurance Code 30-day cooling-off; hawking ban; AFCA; super death benefit nominations; flex commission ban and add-on insurance deferred sales model.
 - **Statistics replaced**: Queensland lotteries rules (60% prize pool) replace China's lottery figures; Sydney Water's 2026–27 price replaces Beijing's water price. China's game-spending figures and stock-market studies are kept and labelled as China's.
+
+## Items in chapter 6 where the Australian picture differs most
+
+- **Supplements and nutrient standards (items 3, 10, 21, 30)**: China's dietary reference intakes are replaced by Australia's Nutrient Reference Values (vitamin D adequate intake 5, 10 and 15 micrograms by age, upper level 80 micrograms; calcium 1,000 mg, 1,300 mg for women from 51 and men from 71, upper level 2,500 mg); Medicare's targeted vitamin D testing (since November 2014) is added. China's compulsory "not a medicine" warning on health foods is replaced by the TGA's listed medicines (AUST L), which aren't evaluated for efficacy before sale, with a Note.
+- **Blood donation (item 17)**: China's donor fee exemptions and 6-month interval move to a Note; the main text uses Lifeblood's rules (whole blood every 12 weeks, age 18 to 75, ferritin testing) and the fact that blood is free to all patients in Australia.
+- **Health checks (item 18)**: China's free blood pressure check from 35 and yearly check-up from 65 are replaced by the Heart Foundation's advice (blood pressure at least every two years from 18) and Medicare's targeted health assessments (45 to 49 at risk, yearly from 75, Aboriginal and Torres Strait Islander people), with the October 2026 review of these assessments.
+- **Conversion practices (item 28)**: Australian state and territory bans are added (Queensland 2020 for health services, ACT 2021, Victoria 2022, South Australia and NSW 2025, Tasmania passed November 2026; none in WA and NT), with QLife; China's Mental Health Law and court cases are kept, the Chongqing case in a Note.
+- **Workplace lifting (item 29)**: SafeWork NSW's position that "how to lift" training alone isn't effective is added beside the UK HSE guidance.
+- **Life table (item 32)**: the WHO 2023 life table for Australia replaces China's (94.8% of 30-year-olds live to 60, 72.4% to 80); the Chinese figures are kept in the text.
+- **Knee arthroscopy and melatonin (items 33, 34)**: Medicare's July 2021 knee arthroscopy rules are added; melatonin is a medicine in Australia (2 mg slow-release is pharmacist-only for 55 and over, otherwise prescription), unlike China where it's a health food.
+- **Consumer protection (items 15, 22)**: China's fortune-telling fraud and livestream jewellery cases are kept as China's; WA Consumer Protection's warning on "curse" psychic scams and Australian Consumer Law rules on health claims are added.
+- **No Australian equivalent (items 35, 37)**: outpatient IV drips for colds aren't usual care in Australia, so Guangdong's list moves to context with a Note. For iodine tablets, ARPANSA's advice (states decide, 130 mg adult dose, over-40s benefit less) and the Food Standards Code's iodised salt range (25 to 65 mg/kg, so 1.5 to 4 kg of salt for one dose) replace China's figures, with a Note that Australia has no nuclear power stations.
+- **Emergency kit (item 36)**: Get Ready Queensland's kit list (10 litres of water per person for 3 days) and the Australian Warning System are added beside China's lists.
 
 ## Open decisions for later chapters
 
