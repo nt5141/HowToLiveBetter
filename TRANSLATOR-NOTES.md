@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 3 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 4 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -95,6 +95,13 @@ Cross-references keep the original numbering: "see Section 13, item 12 (short ti
 - **Insomnia and sleep apnoea (items 26, 27)**: Australian GP guidance (AJGP 2023), the free THIS WAY UP insomnia program and Medicare-rebated psychology are added; China's 2020 diagnostic standard is kept and labelled as such. For sleep apnoea, Medicare sleep study rebates, CPAP costs (not covered by Medicare), the Queensland loan scheme as a state example, and the legal duty to report a condition that affects driving (Austroads) are added.
 - **Period pain (item 25)**: Australian endometriosis and pelvic pain clinics (33 nationally) and the reported 7-year average delay to diagnosis are added.
 - **Domestic violence (item 23)**: 1800RESPECT is added.
+
+## Items in chapter 4 where the Australian picture differs most
+
+- **Time-use statistics (items 14, 15, 16)**: China's 2024 and 2018 time use surveys are replaced by the ABS 2024 Time Use Survey (domestic activities, checking email and social media, watching TV or streaming); the Chinese figures are kept in the notes and labelled as China's. The definitions differ, so the numbers aren't directly comparable.
+- **Commuting (item 18)**: China's daily travel figure is replaced by HILDA commuting times (4.5 hours a week in 2017; almost 66 minutes a day in mainland capitals). Lease break fees and transfer duty are added to the cost of moving, and the National Employment Standards right to request flexible working arrangements (start and finish times, working from home) is added.
+- **Children and social media (item 15)**: the social media minimum age (under 16, from 10 December 2025) is added to the notes.
+- **Self-help for procrastination (item 13)**: the free WA Centre for Clinical Interventions workbook "Put Off Procrastinating" is added, with a caution that it isn't the material tested in the trial; China's 12356 hotline is replaced by Lifeline and Medicare Mental Health.
 
 ## Open decisions for later chapters
 
