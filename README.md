@@ -106,7 +106,8 @@ This book may be out of date or wrong in places, and rules differ between states
 ## Credit and licence
 
 - Original work: *高性价比人生指南* (How To Live Better) by eternity4719, <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 and 2 translated from commit `2e42ee1` (9 December 2026).
-- Licence: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full licence text is in [LICENSE](LICENSE).
+- Licence: this edition (the translation and Australian adaptation) is released under the [MIT License](LICENSE), copyright (c) 2026 Thang (nt5141).
+- The original Chinese text it's based on is licensed by eternity4719 under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full CC BY text is in [LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0). CC BY 4.0 lets an adapter choose their own licence for their adaptation, as long as the credit to the original is kept.
 - Changes made: translated from Chinese into Australian English; Chinese laws, agencies, prices, contact numbers and population statistics replaced with Australian equivalents, or kept and labelled as China's where no Australian figure exists; highlighted **Note (Australia)** boxes added where Australia has no equivalent; links to files not yet translated point to the original repository. The research evidence and sources are kept as in the original. See [TRANSLATOR-NOTES.md](TRANSLATOR-NOTES.md) for the details.
 
-This adaptation is also released under CC BY 4.0. If you reuse it, credit both the original work and this edition, and say what you changed.
+If you reuse this edition, keep the MIT copyright and permission notice, and also keep the credit to the original work above, because the material that comes from the original book remains under CC BY 4.0. It's good practice to say what you changed too.

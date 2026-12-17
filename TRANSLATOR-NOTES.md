@@ -3,7 +3,7 @@
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
 - Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 and 2 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
-- Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
+- Licence: the original book text is CC BY 4.0, which allows translation and adaptation with credit and a statement of changes, and lets the adapter pick their own licence for the adaptation. This edition is MIT licensed (see `LICENSE`); the CC BY text is kept in `LICENSE-CC-BY-4.0` and the credit stays in the README. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
 
