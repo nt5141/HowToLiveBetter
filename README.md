@@ -2,6 +2,14 @@
 
 An Australian English translation and adaptation of [高性价比人生指南 (HowToLiveBetter)](https://github.com/eternity4719/HowToLiveBetter) by eternity4719.
 
+> [!WARNING]
+> **Disclaimer: please read before using this book**
+>
+> - **Translated by AI.** The translation from Chinese and the adaptation to Australian context were done by Claude, an AI model made by Anthropic, not by a human translator.
+> - **Not the repository owner's own work.** The content comes from the original book by eternity4719. The owner of this repository did not write it and does not vouch for it.
+> - **Not guaranteed to be accurate.** The translation, the Australian adaptation and the original content may contain mistakes, omissions or out-of-date information.
+> - **Use at your own risk.** You are responsible for how you use anything here. For legal, medical, financial or other important matters, check official sources and talk to a qualified professional before you act.
+
 The book covers how to live longer and get sick less, what to do when something goes wrong, how to avoid wasting money or getting scammed, and much more. Every item says what it costs you, what you get back, and how strong the evidence is. Sources are journal papers and official documents.
 
 You don't have to do everything. It's a menu, not a to-do list: pick one or two items and that's worth it.
