@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 and 2 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 3 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -85,6 +85,16 @@ Cross-references keep the original numbering: "see Section 13, item 12 (short ti
 - **Night shifts (item 39)**: a Note covers penalty rates under awards and the employer's WHS duty to manage fatigue (Safe Work Australia).
 - **No Australian equivalent (items 40, 47)**: home-pressed peanut oil and liver fluke are kept with Notes, as they mainly matter for people buying oil outside regulated channels and for people who have eaten raw freshwater fish in East or Southeast Asia.
 - **Wood heaters (item 29)**: in Australia solid-fuel burning at home mostly means wood heaters, so the cost and notes are reframed around them, with a caution that the Chinese figures come from much heavier indoor exposure.
+
+## Items in chapter 3 where the Australian picture differs most
+
+- **Crisis and support lines (items 18, 22, 24)**: China's 12356 hotline is replaced by Lifeline 13 11 14 and Beyond Blue, with a Note in item 18; Medicare Mental Health (1800 595 212) and MindSpot's free online courses are added as Australian ways to get help for low mood.
+- **Dealing with organisations (item 19)**: China's police procedure deadlines (30-day case limit, 3-day notice, 7-day review and appeal) have no single Australian equivalent, so they move to a Note. The main text instead uses checkable Australian deadlines and channels: ASIC RG 271 (most complaints to banks and insurers answered within 30 days, then AFCA), the five emergency triage categories, and bribery of public officials as a crime.
+- **Work hours and after-hours contact (items 5, 13)**: the National Employment Standards (38 hours plus reasonable additional hours, with a right to refuse unreasonable ones) and the right to disconnect (from 26 August 2024, and 26 August 2025 for small business) are added.
+- **Sleep statistics (item 9)**: China's 2025 sleep survey figures are replaced by the 2016 Sleep Health Foundation national survey (average 7 hours; 33% to 45% with inadequate sleep); the Chinese figures are kept in the notes.
+- **Insomnia and sleep apnoea (items 26, 27)**: Australian GP guidance (AJGP 2023), the free THIS WAY UP insomnia program and Medicare-rebated psychology are added; China's 2020 diagnostic standard is kept and labelled as such. For sleep apnoea, Medicare sleep study rebates, CPAP costs (not covered by Medicare), the Queensland loan scheme as a state example, and the legal duty to report a condition that affects driving (Austroads) are added.
+- **Period pain (item 25)**: Australian endometriosis and pelvic pain clinics (33 nationally) and the reported 7-year average delay to diagnosis are added.
+- **Domestic violence (item 23)**: 1800RESPECT is added.
 
 ## Open decisions for later chapters
 
