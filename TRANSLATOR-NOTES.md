@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapter 1 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 and 2 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -72,6 +72,19 @@ Cross-references keep the original numbering: "see Section 13, item 12 (short ti
 - **Laws and regulators (items 4, 6, 10, 11, 31, 33, 35, 36, 46)**: Chinese regulations are replaced with Australian ones (licensed gasfitters and the 10-day cooling-off for door-to-door sales, NSW e-bike battery standards, child restraint rules, NSW strata window locks, the Disability Discrimination Act, the APVMA paraquat decision, organ trade offences, radiation regulators and ARPANSA, Safe Work Australia's confined spaces code).
 - **No Australian equivalent (items 23, 41, 47, 48)**: *H. pylori* and gastroscopy screening, natural ice and bongkrekic acid are kept with highlighted notes, as they mainly matter for people from high-risk regions, travellers, and people buying from Asian grocers.
 - **Item 48 first aid**: the original says to make yourself vomit. This edition leaves that out and says to get to hospital and call 000 or the Poisons Information Centre, in line with Australian advice.
+
+## Items in chapter 2 where the Australian picture differs most
+
+- **Smoking and vaping (items 1, 3, 5, 6)**: cigarette prices use the Parliamentary Budget Office's 2026–27 modelled price; quit medicines use the PBS (nicotine patches and varenicline on script) and pharmacist-only cytisine (Cyventine, since late 2026); China's 12320 hotline and WeChat directory are replaced by Quitline 13 7848; China's e-cigarette rules are replaced by Australia's pharmacy-only vaping model (since 1 October 2024; mint, menthol and tobacco flavours only).
+- **Alcohol (items 19, 20, 21)**: NHMRC guideline of no more than 10 standard drinks a week and 4 on any day (10 g per standard drink, which matches the 100 g a week threshold in the research); National Alcohol and Other Drug Hotline 1800 250 015; acamprosate and naltrexone on the PBS with an authority.
+- **Health checks and medicines (items 12, 43, 45)**: the 2023 Australian CVD risk guideline (45–79, diabetes from 35, First Nations from 30) and the Medicare Heart Health Check replace China's lipid-testing schedule and free check-up for over-65s; menopausal hormone therapy on the PBS since March 2025 and the GP menopause health assessment (item 695) since July 2025; RACGP prediabetes cut-offs and yearly retesting replace China's six-monthly rule.
+- **Diet and activity guidelines (items 11, 16, 17, 22, 27, 34, 41)**: Australia's physical activity guidelines and Australian Dietary Guidelines serves are added alongside the research.
+- **Dental (item 10)**: a Note explains that Medicare doesn't cover most adult dental care, with the Child Dental Benefits Schedule and public dental for concession card holders.
+- **Sun (item 31)**: a Note replaces "get more sun" with Cancer Council SunSmart advice (protect at UV Index 3 or above).
+- **Betel nut and aflatoxin (items 8, 40, 46)**: betel nut is prohibited in food under the Food Standards Code; FSANZ's aflatoxin limit for peanuts and tree nuts (0.015 mg/kg) is added; China's "SC" licence number has no Australian equivalent, so item 40 has a Note.
+- **Night shifts (item 39)**: a Note covers penalty rates under awards and the employer's WHS duty to manage fatigue (Safe Work Australia).
+- **No Australian equivalent (items 40, 47)**: home-pressed peanut oil and liver fluke are kept with Notes, as they mainly matter for people buying oil outside regulated channels and for people who have eaten raw freshwater fish in East or Southeast Asia.
+- **Wood heaters (item 29)**: in Australia solid-fuel burning at home mostly means wood heaters, so the cost and notes are reframed around them, with a caution that the Chinese figures come from much heavier indoor exposure.
 
 ## Open decisions for later chapters
 
