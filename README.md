@@ -43,7 +43,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 |---|---|---|
 | 1 | [Don't die early](book/01-dont-die-early.md) | Translated |
 | 2 | [Don't die slowly](book/02-dont-die-slowly.md) | Translated |
-| 3 | Don't waste energy | Not yet translated |
+| 3 | [Don't waste energy](book/03-dont-waste-energy.md) | Translated |
 | 4 | Don't waste time | Not yet translated |
 | 5 | Don't waste money | Not yet translated |
 | 6 | The reverse list: things that look like good value but aren't | Not yet translated |
@@ -105,7 +105,7 @@ This book may be out of date or wrong in places, and rules differ between states
 
 ## Credit and licence
 
-- Original work: *高性价比人生指南* (How To Live Better) by eternity4719, <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 and 2 translated from commit `2e42ee1` (9 December 2026).
+- Original work: *高性价比人生指南* (How To Live Better) by eternity4719, <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 3 translated from commit `2e42ee1` (9 December 2026).
 - Licence: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full licence text is in [LICENSE](LICENSE).
 - Changes made: translated from Chinese into Australian English; Chinese laws, agencies, prices, contact numbers and population statistics replaced with Australian equivalents, or kept and labelled as China's where no Australian figure exists; highlighted **Note (Australia)** boxes added where Australia has no equivalent; links to files not yet translated point to the original repository. The research evidence and sources are kept as in the original. See [TRANSLATOR-NOTES.md](TRANSLATOR-NOTES.md) for the details.
 
