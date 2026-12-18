@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 9 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 10 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -159,6 +159,18 @@ Every item in this chapter rests on a Chinese administrative penalty or crime, s
 - **Conflict and police (items 15, 17, 19, 26)**: ACCC/ASIC debt collection limits, NSW assault and assaulting police maximums, assault causing death, the Victims Support Scheme, NSW prohibited weapons (batons, tasers, pepper spray) and knife custody (up to 4 years from 9 December 2024, self-defence not a reasonable excuse).
 - **Sex, children and the body (items 12, 18, 20, 22, 23)**: NSW voyeurism (ss 91K, 91M), age of consent 16 (17 in SA and Tasmania) and s 66C with the CTM mistake-of-age defence, NSW adoption (consent from 30 days, no private placements; Note that Australia has no safe haven law), Commonwealth organ trafficking, state sex work laws (decriminalised in NSW, Victoria and the NT; Note) and the NSW STI precautions duty.
 - **Copyright and exams (items 24, 25, 29)**: Copyright Act s 132AC and narrow fair dealing (Note on fan fiction, passing off and ACL s 18), and the TEQSA commercial cheating services offence (Note).
+
+## Items in chapter 10 where the Australian picture differs most
+
+The research items (1, 3 to 6, 8, 17, 20) are kept as in the original. The legal and administrative items rest on China's Civil Code, Marriage Registration Regulations and Supreme People's Court interpretations, so the main text was rewritten around the Marriage Act 1961, the Family Law Act 1975 and the child support scheme, with New South Wales as the example state for stalking, inheritance, guardianship and registry fees. The Chinese rules moved to the Benefit field (as a comparison) and the Sources.
+
+- **Statistics (items 7, 9)**: ABS Marriages and Divorces 2025 (118,804 marriages, crude rate 5.3; 49,158 divorces, crude rate 2.2; median 13.4 years to divorce) and the ABS 2024 Time Use Survey replace China's 2024 civil affairs bulletin and time use surveys (kept and labelled). The divorce-to-marriage ratio becomes about 41% in Australia.
+- **Stalking (item 2)**: NSW stalking or intimidation (s 13, 5 years) and AVO breach penalties replace China's 2026 administrative pestering offence and police no-contact orders.
+- **Getting married and health checks (items 13, 14, 21)**: the one-month Notice of Intended Marriage, authorised celebrant, two adult witnesses and NSW registry fees replace China's same-day free registration (Note). Australia has no premarital check and no duty to disclose illness; Medicare reproductive carrier testing (from 1 November 2023) is added and annulment grounds are listed (Note). An unregistered wedding becomes a de facto relationship with most rights, rather than China's mere cohabitation (Note).
+- **Property and debt (items 10, 11, 12, 22)**: the Family Law Act steps from 10 June 2025, binding financial agreements, the presumption that parents' money is a gift, liability only for debts you sign, Kowaliw add-back, s 106B and Stanford v Stanford replace China's default joint and personal property rules, its parental home funding rule (Note), its joint debt rules and its 2025 rules on streamer tipping and gifts to affair partners (Note).
+- **Divorce and children (items 15, 23)**: no-fault divorce after 12 months' separation, the 2-year counselling certificate, court fees from 1 July 2026, family dispute resolution, the 6 May 2024 parenting changes and the Services Australia child support formula replace China's 30-day cooling-off period (Note), fault grounds and its 20% to 30% child support guideline (Note).
+- **Same-sex couples and orientation (items 18, 19)**: Australia allows same-sex marriage and recognises de facto partners, so item 18 becomes "marry or register, and make wills, enduring guardianship and a power of attorney" (NSW intestacy and Person Responsible), with a Note on China's lack of recognition. Item 19 uses annulment grounds and no-fault divorce; China's "serious fault" damages have a Note.
+- **Couple therapy (item 20)**: Relationships Australia SA fees and the Family Relationship Advice Line replace China's Mental Health Law rule on where therapy may be given (Note).
 
 ## Open decisions for later chapters
 
