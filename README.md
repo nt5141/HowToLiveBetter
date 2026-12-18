@@ -50,7 +50,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 7 | [How to get by when you have no money](book/07-getting-by-with-no-money.md) | Translated |
 | 8 | [Don't sink yourself: legal and financial safety](book/08-dont-sink-yourself.md) | Translated |
 | 9 | [Legal red lines ordinary people cross](book/09-legal-red-lines.md) | Translated |
-| 10 | Are dating and marriage worth it? | Not yet translated |
+| 10 | [Are dating and marriage worth it?](book/10-dating-and-marriage.md) | Translated |
 | 11 | Red lines for programmers and tech workers | Not yet translated |
 | 12 | Starting and running a business | Not yet translated |
 | 13 | Emergencies | Not yet translated |
