@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 10 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 11 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -171,6 +171,18 @@ The research items (1, 3 to 6, 8, 17, 20) are kept as in the original. The legal
 - **Divorce and children (items 15, 23)**: no-fault divorce after 12 months' separation, the 2-year counselling certificate, court fees from 1 July 2026, family dispute resolution, the 6 May 2024 parenting changes and the Services Australia child support formula replace China's 30-day cooling-off period (Note), fault grounds and its 20% to 30% child support guideline (Note).
 - **Same-sex couples and orientation (items 18, 19)**: Australia allows same-sex marriage and recognises de facto partners, so item 18 becomes "marry or register, and make wills, enduring guardianship and a power of attorney" (NSW intestacy and Person Responsible), with a Note on China's lack of recognition. Item 19 uses annulment grounds and no-fault divorce; China's "serious fault" damages have a Note.
 - **Couple therapy (item 20)**: Relationships Australia SA fees and the Family Relationship Advice Line replace China's Mental Health Law rule on where therapy may be given (Note).
+
+## Items in chapter 11 where the Australian picture differs most
+
+Every item in this chapter rests on a Chinese criminal, administrative or civil rule, so the main text was rewritten around the Australian equivalent: the computer offences in Part 10.7 of the Commonwealth Criminal Code, the Copyright Act 1968, the Privacy Act 1988, the Corporations Act 2001 and the Interactive Gambling Act 2001, with New South Wales as the example state for computer offences, police powers and ticket resale. The Chinese rules and cases moved to the Benefit field (as a comparison) and the Sources. Penalty units are converted at the Commonwealth rate of $364 (from 1 July 2026).
+
+- **Police and unlocking devices (item 1)**: China's 37-day path to arrest approval becomes NSW detention after arrest (6 hours plus up to 6) and the Crimes Act 1914 s 3LA order to give access to devices (5 years or 300 penalty units; 10 years or 600 for serious offences).
+- **Computer offences (items 3, 4, 6, 8, 9, 10, 21)**: Criminal Code ss 477.2 (10 years), 477.3 (10 years, used for DDoS), 478.1 (2 years), 478.3 and 478.4 (3 years), and NSW Crimes Act ss 308C, 308D, 308E, 308H replace China's art. 285 to 287 and their numeric thresholds (kept as China's). None has a good-faith or reported-afterwards defence; Copyright Act security testing exceptions need the owner's permission. ASD's vulnerability reporting replaces China's four official platforms.
+- **Cheats, cracks and bots (items 2, 3, 20)**: Copyright Act anti-circumvention rules (s 116AN civil; s 132APC 60 penalty units; s 132APE 5 years or 550 penalty units) replace China's technical measures offence; NSW and SA ticket bot bans (NSW $22,000 individual, $110,000 corporation) and NSW fraud replace China's ticket bot cases.
+- **Scraping and privacy (items 4, 15, 16)**: OAIC's Clearview AI determination (3 November 2021) and 2023 scraping statement, the $3 million small business exemption, the s 13G civil penalties ($50 million, 3x benefit or 30% of turnover), the Children's Online Privacy Code (registered 10 December 2026, applies from 10 December 2027, parental consent under 15), the Notifiable Data Breaches scheme and ransomware payment reporting (72 hours, turnover over $3 million) replace China's personal information crime thresholds, PIPL and ICP/MLPS rules (Note).
+- **Gambling and payments (item 5)**: the ACMA online poker case ($24.24 million, including $240,000 against an aider) and AUSTRAC unregistered remittance penalties (7 years) replace China's gambling den and "helping" offences.
+- **Leaving a job (items 6, 7, 12, 13)**: Corporations Act s 184(3) (15 years) for dishonest use of information, Copyright Act s 35(6), UWA v Gray for inventions, the reasonableness test and NSW Restraints of Trade Act, and the 2026 non-competes Bill (exposure draft, threshold $190,100 for 2026–27, not law when checked) replace China's trade secret, work-for-hire and non-compete rules; China's paid non-compete compensation has no equivalent (Note).
+- **No Australian equivalent (items 8, 10, 11, 16, 17, 18, 19)**: China's lifetime network security job ban, vulnerability publishing rules, VPN ban, ICP filing and log retention, generative AI filing (Australia's December 2025 National AI Plan relies on existing laws), unfair competition claims against ad blockers, and the AI relay station case are kept with Notes.
 
 ## Open decisions for later chapters
 
