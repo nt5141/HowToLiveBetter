@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 6 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 7 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -124,6 +124,17 @@ Cross-references keep the original numbering: "see Section 13, item 12 (short ti
 - **Consumer protection (items 15, 22)**: China's fortune-telling fraud and livestream jewellery cases are kept as China's; WA Consumer Protection's warning on "curse" psychic scams and Australian Consumer Law rules on health claims are added.
 - **No Australian equivalent (items 35, 37)**: outpatient IV drips for colds aren't usual care in Australia, so Guangdong's list moves to context with a Note. For iodine tablets, ARPANSA's advice (states decide, 130 mg adult dose, over-40s benefit less) and the Food Standards Code's iodised salt range (25 to 65 mg/kg, so 1.5 to 4 kg of salt for one dose) replace China's figures, with a Note that Australia has no nuclear power stations.
 - **Emergency kit (item 36)**: Get Ready Queensland's kit list (10 litres of water per person for 3 days) and the Australian Warning System are added beside China's lists.
+
+## Items in chapter 7 where the Australian picture differs most
+
+Almost every item in this chapter describes a Chinese welfare, labour or legal process, so the main text was rewritten around the Australian equivalent and the Chinese rules moved to the Benefit field (as a comparison) and the Sources.
+
+- **Income support (items 1, 6, 7, 8)**: China's contribution-based unemployment insurance becomes JobSeeker Payment (rates from 20 September 2026, liquid assets waiting period), with a Note that Australia has no contribution-based scheme. China's temporary assistance becomes Crisis Payment and charity emergency relief (Note: only for people on or eligible for income support). China's minimum living allowance becomes the range of Centrelink payments, the Low Income Health Care Card and Rent Assistance (Note on household and hukou rules). China's two disability subsidies become the Disability Support Pension, carer payments and the NDIS.
+- **Wages and work (items 2, 5, 12, 13, 15, 22)**: China's labour inspection and arbitration become the Fair Work Ombudsman, the $100,000 small claims procedure and the wage theft offence (from 1 January 2025); China's 50% to 100% extra compensation and final arbitration awards move to a Note. Employment services become Workforce Australia and Inclusive Employment Australia; the rule against charging job applicants (Fair Work) replaces China's deposit ban. China's "employment difficulty" status has no equivalent (Note); wage subsidies and Free TAFE are used instead. Item 22 now covers employee versus contractor (from 26 August 2024) and the Fair Entitlements Guarantee, with a Note on household employers.
+- **Health (items 9, 10, 20)**: China's annual residents' medical insurance premium has no equivalent because Medicare depends on residency (Note); item 9's money cost tag is kept from the original. Serious illness uses public hospitals, the PBS Safety Net, sick leave dismissal protection and lender hardship. Item 20 shifts from private medical insurance to income protection and insurance through super, with the Insurance Contracts Act duty of reasonable care.
+- **Homelessness and ID (items 4, 11, 21)**: China's relief stations become state homelessness lines (Link2home, Queensland Homeless Hotline and others) and Ask Izzy, with a Note that there's no general right to a bed or a ticket home. Australia has no national ID card (Note); Centrelink's alternative identity arrangements are added.
+- **Housing, food and super (items 16, 17, 18)**: AIHW waiting list figures replace China's public rental rules; the national minimum wage is added beside China's spending shares (kept and labelled); Payday Super and the residence-based Age Pension replace China's 15-year contribution rule, with a Note on China's contribution-linked residence rights.
+- **Records, bankruptcy and debt (items 19, 23)**: Commonwealth and state spent convictions schemes and national bankruptcy (AFSA) replace China's juvenile record sealing and Shenzhen's personal bankruptcy rules; China's "dishonest judgment debtor" list moves to a Note. Lender hardship arrangements, credit report retention periods and debt management firm licensing replace China's credit card instalment rules.
 
 ## Open decisions for later chapters
 
