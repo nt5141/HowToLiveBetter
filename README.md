@@ -48,7 +48,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 5 | [Don't waste money](book/05-dont-waste-money.md) | Translated |
 | 6 | [The reverse list: things that look like good value but aren't](book/06-the-reverse-list.md) | Translated |
 | 7 | [How to get by when you have no money](book/07-getting-by-with-no-money.md) | Translated |
-| 8 | Don't sink yourself | Not yet translated |
+| 8 | [Don't sink yourself: legal and financial safety](book/08-dont-sink-yourself.md) | Translated |
 | 9 | Legal red lines ordinary people cross | Not yet translated |
 | 10 | Are dating and marriage worth it? | Not yet translated |
 | 11 | Red lines for programmers and tech workers | Not yet translated |
