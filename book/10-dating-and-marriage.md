@@ -250,3 +250,7 @@ The items fall into the groups below. Item numbers are in brackets.
 - Notes: Write the plan in detail: the payment day and account for any private child support, which days and times the children change houses, and how school holidays and special days are shared. This gives you evidence later. Services Australia has an online estimator to show what the formula would give. If you're worried a parent or relative will take or hide a child, get urgent legal advice; the court can make orders, and an AVO can protect you and the children (see Section 8, item 43). The Family Relationship Advice Line (1800 050 321) and Family Relationship Centres can help you reach an agreement. For divorce itself, see item 15 in this section (the cost of getting out). The first beneficiaries are the children, then you.
 
 > **Note (Australia):** China's child support guideline of 20% to 30% of the paying parent's income, and its rule that children under two generally live with their mother, have no Australian equivalent. Australia uses the Services Australia formula, which depends on both parents' incomes and the share of care, and decides living arrangements on the child's best interests with no presumption about either parent.
+
+---
+
+*Translated and adapted from [高性价比人生指南](https://github.com/eternity4719/HowToLiveBetter) by eternity4719, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This is an unofficial Australian edition, not endorsed by the original author. See [Credit and licence](../README.md#credit-and-licence) for the changes made.*
