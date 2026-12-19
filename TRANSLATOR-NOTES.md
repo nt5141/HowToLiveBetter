@@ -10,6 +10,8 @@ How the original Chinese text is adapted for Australian readers. Follow these ru
 - Source: [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter), `book/NN-<Chinese title>.md`.
 - Target: `book/NN-<english-slug>.md`, same chapter number (for example `book/01-dont-die-early.md`).
 - One chapter per pull request. Update the chapter's row in the README contents table to link it and mark it "Translated".
+- End every chapter file with the attribution footer used in the other chapters (credit to eternity4719, CC BY 4.0 link, "not endorsed by the original author", link to the README's Credit and licence section). It's needed so a chapter shared on its own still carries the credit the licence asks for.
+- If a chapter is translated from a newer commit of the original than `2e42ee1`, record that commit and date here and update the README's "Source version" line.
 - Note at the top of each chapter which source chapter it was translated from and when the Australian details were checked.
 
 ## Language
