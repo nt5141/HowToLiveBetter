@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 11 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 11 and 13 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -183,6 +183,18 @@ Every item in this chapter rests on a Chinese criminal, administrative or civil 
 - **Gambling and payments (item 5)**: the ACMA online poker case ($24.24 million, including $240,000 against an aider) and AUSTRAC unregistered remittance penalties (7 years) replace China's gambling den and "helping" offences.
 - **Leaving a job (items 6, 7, 12, 13)**: Corporations Act s 184(3) (15 years) for dishonest use of information, Copyright Act s 35(6), UWA v Gray for inventions, the reasonableness test and NSW Restraints of Trade Act, and the 2026 non-competes Bill (exposure draft, threshold $190,100 for 2026–27, not law when checked) replace China's trade secret, work-for-hire and non-compete rules; China's paid non-compete compensation has no equivalent (Note).
 - **No Australian equivalent (items 8, 10, 11, 16, 17, 18, 19)**: China's lifetime network security job ban, vulnerability publishing rules, VPN ban, ICP filing and log retention, generative AI filing (Australia's December 2025 National AI Plan relies on existing laws), unfair competition claims against ad blockers, and the AI relay station case are kept with Notes.
+
+## Items in chapter 13 where the Australian picture differs most
+
+Most items are first aid, so the research and international guidelines are kept as in the original, and China's 120 and 110 are replaced by 000 throughout. Where Australian first aid advice (ANZCOR, as published by healthdirect, state health departments and poisons centres) differs from the original, the main text follows the Australian advice and the Notes explain the difference. New South Wales is the example state for criminal law, victims support and sexual assault services.
+
+- **Different first aid (items 7, 26, 29, 34, 43, 44)**: choking in adults and children over 1 is up to 5 back blows then up to 5 chest thrusts, with abdominal thrusts advised against (the original teaches back blows plus abdominal thrusts); snakebite uses a pressure immobilisation bandage for all Australian snakes (the original says "don't tie it tight"); ticks are frozen with an ether spray, not pulled with tweezers ("freeze it, don't squeeze it"); infant chest compressions and thrusts use 2 fingers, as healthdirect teaches, with the 2025 US change to the heel of the hand explained; the chest pain headline uses the Heart Foundation's 10 minutes rather than NICE's 15.
+- **Rescuers and the law (items 1, 2, 16, 39)**: China's Civil Code art. 184 is replaced by good Samaritan laws (NSW Civil Liability Act s 57), with Queensland's lack of protection for lay bystanders; the NT's s 155 duty to rescue (7 years) is added. China's national "acting bravely" benefits become the NSW Victims Support Scheme (people injured stopping a crime, rescuing a victim or arresting an offender), Medicare and workers' compensation, with a Note on the Australian Bravery Decorations.
+- **Crime (items 36, 37)**: NSW robbery (ss 94, 95, 97: 14, 20 and 25 years), self-defence (ss 418, 420), affray (s 93C, 10 years) and concealing a serious indictable offence (s 316, 2 years and up) replace China's robbery, group fight and witness rules (kept as China's).
+- **Services and numbers**: Poisons Information Centre 13 11 26 (item 20, giving no milk or water unless told, following the Red Cross); NSW PEP hotline 1800 737 669 and NSW Health PEP costs (item 38); NSW Health Sexual Assault Services and over-the-counter emergency contraception (72 and 120 hours) (item 42); adrenaline autoinjectors on the PBS by authority or over the counter (item 15); Ausgrid's 8-metre rule for fallen powerlines (item 18); WA Police and AMSA outback advice (3 litres per person per day, stay with the vehicle, registered PLB) (item 27).
+- **Statistics added**: Royal Life Saving's 357 drowning deaths in 2024–25 (item 25); the Australian Snakebite Project (median 87 envenomings and 2 deaths a year) (item 29); ACCC's five children a week to emergency with button battery injuries and the small magnet ban (item 45); the 1989 Newcastle earthquake (item 30). China's carbon monoxide, snakebite, tick disease and GI bleeding figures are kept and labelled as China's.
+- **Smoke alarms (item 24)**: NSW alarms on every level and Queensland's interconnected photoelectric alarms by 1 January 2027.
+- **No Australian equivalent (items 13, 31, 33, 39)**: rabies in dogs and cats (Australia has only bat lyssavirus; NSW Health bat bite advice is added), bears (dingo advice from K'gari and cassowaries are added), high altitude (Kosciuszko is 2,228 m) and China's bravery benefits are kept with Notes.
 
 ## Open decisions for later chapters
 

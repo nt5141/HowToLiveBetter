@@ -53,7 +53,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 10 | [Are dating and marriage worth it?](book/10-dating-and-marriage.md) | Translated |
 | 11 | [Red lines for programmers and tech workers](book/11-red-lines-for-tech-workers.md) | Translated |
 | 12 | Starting and running a business | Not yet translated |
-| 13 | Emergencies | Not yet translated |
+| 13 | [Emergencies](book/13-emergencies.md) | Translated |
 | 14 | Account and information security | Not yet translated |
 | 15 | Renting and buying a home | Not yet translated |
 | 16 | Living with a chronic illness | Not yet translated |
