@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 13 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 14 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -208,7 +208,18 @@ Most items are first aid, so the research and international guidelines are kept 
 - **Smoke alarms (item 24)**: NSW alarms on every level and Queensland's interconnected photoelectric alarms by 1 January 2027.
 - **No Australian equivalent (items 13, 31, 33, 39)**: rabies in dogs and cats (Australia has only bat lyssavirus; NSW Health bat bite advice is added), bears (dingo advice from K'gari and cassowaries are added), high altitude (Kosciuszko is 2,228 m) and China's bravery benefits are kept with Notes.
 
+## Items in chapter 14 where the Australian picture differs most
+
+From chapter 14 on, Victoria replaces New South Wales as the example state where state law matters. The research (Google's login challenge study, the AI relay measurement study) and the overseas government guidance (CISA, FCC, UK NCSC, US FTC) are kept as in the original.
+
+- **Passwords and MFA (items 1, 2)**: the Australian Cyber Security Centre's advice (turn on MFA first; passphrases of 4 or more random words, at least 15 characters, unique per account) is added beside CISA's.
+- **Phones and SIMs (items 3, 4, 12)**: ACMA's Customer Identity Authentication Determination 2022 (MFA before SIM swaps and other high-risk transactions, from 30 June 2022), Optus and Vodafone default SIM PIN 0000, AMTA's IMEI blocking across all Australian networks and provider numbers, Victoria Police online reporting and 131 444, and ACMA's 6-month number recycling period replace China's carrier numbers, the MIIT case (kept as China's) and the 90-day freeze.
+- **Card fraud (item 5)**: the ePayments Code (no liability after reporting or where you clearly didn't contribute; the bank must prove contribution; $150 cap; 21 and 45 day investigation limits), the June 2026 HSBC penalty and the Scams Prevention Framework (mostly from 31 March 2027) replace the Supreme People's Court's bank card rules (kept as a comparison, with a Note on credit card repayment and credit records).
+- **Privacy rights (items 7, 8)**: APP 3.2 (reasonably necessary), APP 3.3, the OAIC's guidance on bundled and withdrawn consent, APP 11.2, 12 and 13, the 30-day response expectation and OAIC complaints replace China's Personal Information Protection Law (kept as a comparison). Notes explain that Australia has no rule that an app must serve you if you refuse non-essential data, a small business exemption, no general right to deletion, and no right to sue directly under the APPs (only the statutory privacy tort since 10 June 2025).
+- **Facial recognition (item 9)**: biometric information as sensitive information, the Bunnings determination (29 October 2024) and Administrative Review Tribunal decision (4 February 2026), the Kmart determination (September 2025), OAIC retail guidance (July 2026) and Victoria's ban on surveillance devices in workplace toilets, washrooms, change rooms and lactation rooms replace China's 2025 facial recognition measures (kept as a comparison, with a Note).
+- **No Australian equivalent (items 10, 11)**: the AI relay warning from China's Ministry of State Security is kept with a Note. China's "one ID check" for phone cards and linked accounts and UnionPay's card check have no equivalent; the main text uses free credit reports, free credit bans (21 days, extendable without limit), IDCARE and the Commonwealth victims' certificate.
+
 ## Open decisions for later chapters
 
-1. **National or state focus**: notes are national, with one state as an example where rules differ. A state-first edition is possible.
+1. **National or state focus**: notes are national, with one state as an example where rules differ (New South Wales for chapters 8 to 13, Victoria from chapter 14). A state-first edition is possible.
 2. **Listing this edition**: the original repository has a page listing translations (`其他语言.md`); this edition could be added there by opening an issue with the author.

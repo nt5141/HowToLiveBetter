@@ -54,7 +54,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 11 | [Red lines for programmers and tech workers](book/11-red-lines-for-tech-workers.md) | Translated |
 | 12 | [Starting and running a business](book/12-starting-and-running-a-business.md) | Translated |
 | 13 | [Emergencies](book/13-emergencies.md) | Translated |
-| 14 | Account and information security | Not yet translated |
+| 14 | [Account and information security](book/14-account-and-information-security.md) | Translated |
 | 15 | Renting and buying a home | Not yet translated |
 | 16 | Living with a chronic illness | Not yet translated |
 | 17 | Older people in the family | Not yet translated |
