@@ -56,7 +56,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 13 | [Emergencies](book/13-emergencies.md) | Translated |
 | 14 | [Account and information security](book/14-account-and-information-security.md) | Translated |
 | 15 | [Renting and buying a home](book/15-renting-and-buying-a-home.md) | Translated |
-| 16 | Living with a chronic illness | Not yet translated |
+| 16 | [Living with a chronic illness](book/16-living-with-a-chronic-illness.md) | Translated |
 | 17 | Older people in the family | Not yet translated |
 | 18 | Is raising children worth it? | Not yet translated |
 | 19 | Work, leaving a job and workplace injury | Not yet translated |
