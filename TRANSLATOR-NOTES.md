@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 17 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 18 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -250,6 +250,16 @@ The health items (8, 9, 10, 13) are international research, kept as in the origi
 - **Carer's leave (item 12)**: provincial leave for only children becomes the National Employment Standards' paid and unpaid carer's leave, which has no such limit (Note).
 - **Memory checks (item 13)**: Dementia Australia 2026 prevalence, the Medicare 75+ health assessment, Victoria's CDAMS clinics and the duty to report dementia to Transport Victoria are added.
 - **Cataracts (item 9)**: AIHW median public wait of 106 days (2024–25) is added.
+
+## Items in chapter 18 where the Australian picture differs most
+
+The author's own reasoning (items 4 to 6) and the fertility research (item 7) are kept as in the original, with Australian figures added. Items 1 to 3 were rewritten around the Australian equivalent, with Victoria as the example state.
+
+- **Family payments (item 1)**: China's flat 3,600 yuan childcare subsidy and its tax deduction for children have no equivalent (Note). Family Tax Benefit, the newborn payments, the Child Care Subsidy (rates from July 2026; 72 hours a fortnight since 5 January 2026) and Victoria's Free Kinder are used instead.
+- **Parental leave (item 2)**: China's 98 days of maternity leave, wage-linked maternity insurance and provincial leave become Parental Leave Pay (130 days at $200.94 for births from 1 July 2026) and up to 12 months of unpaid leave under the Fair Work Act. A Note covers the flat minimum-wage rate and the lack of yearly childcare leave. The Services Australia income test web page still showed 2024-25 limits when checked, so the 2025-26 limits come from its July 2026 payments guide and the DSS rates list.
+- **Pregnancy and breastfeeding at work (item 3)**: general protections (21 days to apply), safe jobs, flexible work requests and Victorian equal opportunity law. China's daily breastfeeding hour and its ban on overtime and night shifts have no equivalent (Note).
+- **Time and money (items 4, 5)**: ABS 2024 Time Use Survey figures and a worked example at the minimum wage; Victorian school payment rules; the 2024 budget standards report is cited only to show what such totals leave out.
+- **Age and fertility (item 7)**: ANZARD 2024 live birth rates are added beside the UK figures, and the "In plain words" field uses them. China's ban on assisted reproduction for single women is kept as a comparison; single women can have treatment in Victoria.
 
 ## Open decisions for later chapters
 
