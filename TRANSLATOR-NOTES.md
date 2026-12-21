@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 18 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 19 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -260,6 +260,16 @@ The author's own reasoning (items 4 to 6) and the fertility research (item 7) ar
 - **Pregnancy and breastfeeding at work (item 3)**: general protections (21 days to apply), safe jobs, flexible work requests and Victorian equal opportunity law. China's daily breastfeeding hour and its ban on overtime and night shifts have no equivalent (Note).
 - **Time and money (items 4, 5)**: ABS 2024 Time Use Survey figures and a worked example at the minimum wage; Victorian school payment rules; the 2024 budget standards report is cited only to show what such totals leave out.
 - **Age and fertility (item 7)**: ANZARD 2024 live birth rates are added beside the UK figures, and the "In plain words" field uses them. China's ban on assisted reproduction for single women is kept as a comparison; single women can have treatment in Victoria.
+
+## Items in chapter 19 where the Australian picture differs most
+
+The health research (items 10 and 16) is kept as in the original. The rest was rewritten around the Fair Work Act (national) and Victoria's safety and WorkCover schemes, with Victoria as the example state.
+
+- **Pay and leave (items 1, 2, 3)**: China's national overtime rates and 50% to 100% late-payment add-on have no equivalent (Note); award rates are used, with the General Retail Industry Award as the example. Annual leave that grows with total working life and triple pay for missed leave become 4 weeks a year plus Victorian long service leave (Note). China's legal limits on probation have no equivalent (Note); the 6 and 12 month minimum employment periods are used.
+- **Ending a job (items 4 to 8, 17, 18)**: "N", "N+1" and "2N" become redundancy pay, notice, and unfair dismissal (cap $95,050 from 1 July 2026) or general protections, with Notes where they don't line up. China's leaving certificate becomes the Employment Separation Certificate (Note). The 2026-27 tax-free redundancy limits replace China's 3-times-average-wage exemption.
+- **Safety and WorkCover (items 9 to 15)**: Victorian WorkCover steps, weekly payments, impairment thresholds and death payments replace China's work injury insurance. Commuting injuries go to the TAC in Victoria, and states differ (Note). China's 48-hour sudden illness rule and compulsory leaving health check have no equivalent (Notes). The 2026-27 maximum impairment lump sum is left out because sources disagreed and WorkSafe's own table couldn't be opened.
+- **Bullying (item 16)**: Fair Work Commission stop orders, Victoria's psychological health regulations (1 December 2025), Brodie's Law, mental injury claims and the July 2026 limits on non-disclosure agreements replace China's general provisions.
+- **Contracts, super and changes (items 19 to 25)**: China's double wages for no written contract, resigning with a payout over unpaid social insurance, closed list of penalties, one-month acceptance rule and 10% cap on labour hire have no equivalent (Notes). Super, the ATO's unpaid super process, deduction rules, fixed-term contract limits and "same job, same pay" orders are used. We found no general Australian duty to give an employee a copy of the signed contract, and say so in item 25.
 
 ## Open decisions for later chapters
 
