@@ -59,7 +59,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 16 | [Living with a chronic illness](book/16-living-with-a-chronic-illness.md) | Translated |
 | 17 | [Older people in the family](book/17-older-people-in-the-family.md) | Translated |
 | 18 | [Is raising children worth it?](book/18-is-raising-children-worth-it.md) | Translated |
-| 19 | Work, leaving a job and workplace injury | Not yet translated |
+| 19 | [Work, leaving a job and workplace injury](book/19-work-leaving-a-job-and-workplace-injury.md) | Translated |
 | 20 | Caring for a newborn | Not yet translated |
 | 21 | Overseas travel and safety abroad | Not yet translated |
 | 22 | How to relax | Not yet translated |
