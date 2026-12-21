@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 16 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 17 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -239,6 +239,17 @@ Most items are clinical research and international guidelines (ADA, ACR, NICE, E
 - **Medicines and prices (items 1, 4, 9, 11, 13)**: Home Medicines Review and dose administration aids (item 1); TGA listed medicines (AUST L, not assessed for efficacy) and the TGA St John's wort interaction sheet replace China's health food warning (item 4); allopurinol PBS price, Australian Prescriber's 0.36 mmol/L target and the 2022 AJGP suggestion of HLA-B\*5801 screening for Han Chinese and Korean patients; benzbromarone (China) versus probenecid (Australia) (item 9); entecavir and tenofovir on the PBS with any doctor able to prescribe from 1 September 2026, replacing China's bulk-purchase price (item 11); dapagliflozin on the PBS for CKD from 1 September 2022, expanded 1 February 2026 (item 13).
 - **Statistics replaced**: AIHW COPD prevalence (4.8% of people 45 and over in 2022) and the October 2024 COPD Clinical Care Standard (item 12); AIHW CKD markers in 14.2% of adults, 7.4% of them aware (2022–24) (item 13); Doherty Institute hepatitis B care cascade (24.5% in care, 12.6% on treatment, almost a third undiagnosed) (item 11). China's COPD, CKD and diabetic CKD figures are kept and labelled as China's.
 - **Australian guidance added**: RACGP eye (at diagnosis, then two-yearly) and risk-based foot checks, NDSS cycle of care and KeepSight (item 7); GESA 2022 consensus on liver cancer surveillance (item 11); Lung Foundation Australia's pulmonary rehabilitation finder (item 12); Kidney Health Australia's yearly Kidney Health Check for diabetes, high blood pressure and First Nations people 18 and over (item 13); the COSA 2018 position statement on exercise in cancer care (item 14).
+
+## Items in chapter 17 where the Australian picture differs most
+
+The health items (8, 9, 10, 13) are international research, kept as in the original with Australian services added. The legal and money items were rewritten around the Australian equivalent, with Victoria as the example state for powers of attorney, medical decisions, wills, VCAT and driver licensing.
+
+- **Planning ahead (items 1, 2)**: China's single guardianship agreement becomes two Victorian documents, the enduring power of attorney and the medical treatment decision maker appointment, with VCAT as the fallback (Note). China's six forms of will become Victoria's rule of writing plus two witnesses; an unwitnessed handwritten will, valid in China, needs a court application in Victoria (Note). Marriage revoking a will, intestacy and the section 11 witness rule are added.
+- **Scams and home equity (items 3 to 6)**: Scamwatch 2025 figures for people 65 and over ($88.8 million, 26.5% of losses), elder financial abuse, and the 10-business-day cooling-off are added; the FTC and Chinese cases are kept. China's illegal fundraising in elder care becomes unsolicited retirement investment and super-switching offers (Shield and First Guardian), with a Note on China's "bear your own losses" rule. China's pilot reverse mortgage insurance becomes the Home Equity Access Scheme (3.95%) and regulated reverse mortgages. The original's pointer to Section 13 for scam rules is left out of item 3, because that chapter has no scam items.
+- **Care (items 7, 11)**: long-term care insurance has no equivalent (Note); Support at Home (budgets from 1 October 2026), the NDIS under 65 and carer payments are used. China's 12-month deposit cap has no equivalent (Note); refundable deposits (2% a year retention for up to 5 years, refund within 14 days, $789,686 approval threshold from 1 July 2026) and the Accommodation Payment Guarantee Scheme are used. The health.gov.au web page still showed the 2025–26 threshold when checked, so the 2026–27 figure comes from the department's 1 July 2026 schedule.
+- **Carer's leave (item 12)**: provincial leave for only children becomes the National Employment Standards' paid and unpaid carer's leave, which has no such limit (Note).
+- **Memory checks (item 13)**: Dementia Australia 2026 prevalence, the Medicare 75+ health assessment, Victoria's CDAMS clinics and the duty to report dementia to Transport Victoria are added.
+- **Cataracts (item 9)**: AIHW median public wait of 106 days (2024–25) is added.
 
 ## Open decisions for later chapters
 
