@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 26 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 27 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -374,6 +374,24 @@ Translated from commit `c19aac9`. Almost every item rests on a Chinese licence, 
 - **Copyright (item 9)**: the title changes, because the safe harbour leaves out ordinary platforms. The Redbubble case replaces China's 15-day process (Note).
 - **Data (items 10, 12)**: APP 8 and the Notifiable Data Breaches scheme replace China's export thresholds and 4-hour reports.
 - **Subscriptions (item 13)**: the Unfair Trading Practices Act 2026, from 1 July 2027. Reminder rules hadn't been made in the sources found.
+
+## Items in chapter 27 where the Australian picture differs most
+
+Translated from commit `c19aac9`, because the original corrected several items after `2e42ee1` (for example, it added the higher folic acid dose for people at high risk). The research is kept as in the original. Victoria is the example state. The cost tags are the original's, so items 13 and 14 keep `money=low` although both are free in Victoria.
+
+- **Folic acid (item 1)**: the RACGP's start time (at least 1 month before) and 5 mg high-risk dose are given beside China's 3 months and 4 mg. No free Australian program was found (Note).
+- **Check-ups (item 2)**: 10 visits for a first baby and 7 for later ones, starting before 10 weeks, replace China's handbook and five free visits (Note).
+- **Infections (item 3)**: Victoria's three syphilis tests and its congenital syphilis figures are added.
+- **Aspirin (item 5)**: the title says to start before 16 weeks. The Note compares 81 mg (US), 100 mg (tablets in China) and 150 mg (SOMANZ 2023).
+- **Gestational diabetes (item 6)**: the ADIPS 2025 cut-offs and early testing are added.
+- **Waters breaking (item 8)**: the title and advice change. The original tells everyone to lie down and call an ambulance. The Australian sources found say to ring the hospital, and keep 000 for a cord that can be felt or a baby who isn't head-first (Note).
+- **Epidurals and caesareans (items 9, 10)**: AIHW figures (42% in 2021 and 41% in 2023). Pregnancy, Birth and Baby is more cautious than the Cochrane review about assisted births, and the text says so.
+- **Money (item 11)**: rewritten around Medicare and private insurance waiting periods, because there's no employer maternity insurance (Note). Out-of-pocket figures come from CHOICE.
+- **Paperwork (items 12, 14, 15)**: the Newborn Child Declaration, Medicare enrolment and birth registration with Births, Deaths and Marriages Victoria replace China's birth certificate, resident insurance and household registration (Notes).
+- **Newborn tests (item 13)**: Victoria's 35 conditions. The state policy gives 36 to 72 hours after birth for the heel prick.
+- **Flu vaccine (item 18)**: free in pregnancy, so the original's advice on choosing a brand moves to a Note. Whooping cough and RSV vaccines are mentioned.
+- **Birth spacing (item 20)**: the RACGP only advises against gaps under 6 months; the Royal Women's Hospital says 18 months after a caesarean. The original's 18 months and WHO's two years are kept.
+- ***Listeria* (item 21)**: FSANZ is stricter on leftovers (within a day) and soft cheeses (Note). National case numbers are from 2011 to 2015, the latest in the national guideline.
 
 ## Open decisions for later chapters
 
