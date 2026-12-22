@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 34 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 35 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -498,6 +498,19 @@ Translated from commit `c19aac9`. The trials, reviews and US figures are kept; C
 - **Old medicines (item 10)**: the title changes. Pharmacies (NatRUM) replace the hazardous waste bin (Note). The federal page showed funding only to 30 June 2026: recheck.
 - **Antibiotics and alcohol (item 11)**: the title changes. The Australian leaflet says 24 hours after metronidazole, and Australian Prescriber sees no hazard with cephalosporins. China's 7-day rule is kept and marked as disputed.
 - **Driving (item 12)**: the title adds sleep medicines. Victorian law covers impairment by any drug, unlike China's (Note).
+
+## Items in chapter 35 where the Australian picture differs most
+
+Translated from commit `c19aac9`, with Victoria as the example state. The research, US guidance and the Zhengzhou flood investigation are kept.
+
+- **Bushfires (introduction)**: the original has no bushfire item. CFA advice is added as a Note, not as a new item, so the item numbers still match the original.
+- **Warnings (introduction, item 2)**: China's orange and red rainstorm warnings become the three levels of the Australian Warning System and Bureau of Meteorology warnings.
+- **Floods (items 1 to 3)**: Australian flood death studies, VICSES depths, Royal Life Saving WA and NSW SES advice, the 2011 Lockyer Valley floods and the January 2026 Great Ocean Road flood are added. Advice on leaving a car in fast water differs between sources, and the item says so. We found no official Australian advice on underground car parks (Note). Motor policies vary on flood cover (Note).
+- **Heat (item 4)**: Victorian excess deaths, and NSW Health's 39 °C for fans, beside China's 32 °C and WHO's 40 °C.
+- **Generators (item 5)**: Energy Safe Victoria allows a carport and the health department doesn't. The stricter advice is used (Note).
+- **Flights (item 6)**: CASA's rule on leaving bags behind replaces the original's remark that no Chinese rule was found.
+- **Tsunamis (item 7)**: the Australian distances (1 km inland or 10 metres up) are smaller than the US ones, so they're given as the minimum (Note).
+- **Nuclear (item 8)**: Smartraveller advice is added. Australia has no nuclear power stations (Note). The Western Australian warship plan is an interim version; recheck its zones when updating.
 
 ## Open decisions for later chapters
 
