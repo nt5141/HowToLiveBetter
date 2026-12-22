@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 19 translated from commit `2e42ee1` (9 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 19 translated from commit `2e42ee1` (9 December 2026), chapter 20 from commit `c19aac9` (21 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -270,6 +270,23 @@ The health research (items 10 and 16) is kept as in the original. The rest was r
 - **Safety and WorkCover (items 9 to 15)**: Victorian WorkCover steps, weekly payments, impairment thresholds and death payments replace China's work injury insurance. Commuting injuries go to the TAC in Victoria, and states differ (Note). China's 48-hour sudden illness rule and compulsory leaving health check have no equivalent (Notes). The 2026-27 maximum impairment lump sum is left out because sources disagreed and WorkSafe's own table couldn't be opened.
 - **Bullying (item 16)**: Fair Work Commission stop orders, Victoria's psychological health regulations (1 December 2025), Brodie's Law, mental injury claims and the July 2026 limits on non-disclosure agreements replace China's general provisions.
 - **Contracts, super and changes (items 19 to 25)**: China's double wages for no written contract, resigning with a payout over unpaid social insurance, closed list of penalties, one-month acceptance rule and 10% cap on labour hire have no equivalent (Notes). Super, the ATO's unpaid super process, deduction rules, fixed-term contract limits and "same job, same pay" orders are used. We found no general Australian duty to give an employee a copy of the signed contract, and say so in item 25.
+
+## Items in chapter 20 where the Australian picture differs most
+
+Translated from commit `c19aac9`, because the original corrected items 4, 6, 7, 10 and 15 after `2e42ee1` (for example, honey went from grade A to B, and the vitamin K figures were replaced). The research is kept as in the original. Victoria is the example state.
+
+- **Safe sleep (item 1)**: Red Nose's 2024 figures and the infant sleep product standards (in force 19 January 2026) are added. A Note says Red Nose doesn't actively encourage dummies, unlike the American guideline.
+- **Vaccines (items 2, 3)**: the National Immunisation Program (May 2026), Victoria's schedule (July 2026), the RSV program and No Jab No Play replace China's 2026 schedule and vaccine law.
+- **Feeding (items 4, 5, 6)**: NHMRC guidelines and ABS 2022 breastfeeding rates. Item 5 keeps the original's 70°C advice, with a Note that most Australian advice says boiled water cooled to lukewarm; Queensland Health's *Cronobacter* fact sheet says 70°C or hotter.
+- **Vitamin K (item 7)**: the NHMRC joint statement, consent, and the three-dose option by mouth.
+- **Fever (item 8)**: Australian sources differ slightly (Pregnancy, Birth and Baby says emergency department under 3 months; the Royal Children's Hospital says a doctor as soon as possible, and hospital under 1 month). The original's stricter advice is kept.
+- **Nappies (item 10)**: ACCC recalls and CHOICE tests replace China's spot checks, with a Note. The formamide investigation is kept as China's.
+- **Second-hand items (item 11)**: Transport Victoria's car seat checks and the Australian cot standards are added. A Note says Red Nose accepts a second-hand mattress that is firm, clean and well fitting.
+- **Peanut (item 12)**: a Note gives ASCIA's advice to introduce common allergens to all babies before 12 months, with a doctor's advice first for severe eczema or an existing food allergy.
+- **Jaundice (item 13)**: Australian advice treats pale poo as urgent. Victorian maternal and child health visits replace China's home visit and 28-day check.
+- **Walkers (item 15)**: not banned in Australia; the 2013 mandatory standard and ACCC injury figure are used.
+- **Vitamin D (item 16)**: the original says all babies; Australian advice is targeted at babies at risk, so the title and "In plain words" were changed and a Note explains.
+- **Hot water (item 17)**: Victoria's 50°C bathroom limit, the 5 August 1998 cut-off and tempering valves are added.
 
 ## Open decisions for later chapters
 

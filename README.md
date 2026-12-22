@@ -60,7 +60,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 17 | [Older people in the family](book/17-older-people-in-the-family.md) | Translated |
 | 18 | [Is raising children worth it?](book/18-is-raising-children-worth-it.md) | Translated |
 | 19 | [Work, leaving a job and workplace injury](book/19-work-leaving-a-job-and-workplace-injury.md) | Translated |
-| 20 | Caring for a newborn | Not yet translated |
+| 20 | [Caring for a newborn](book/20-caring-for-a-newborn.md) | Translated |
 | 21 | Overseas travel and safety abroad | Not yet translated |
 | 22 | How to relax | Not yet translated |
 | 23 | Which skills are worth learning | Not yet translated |
@@ -106,7 +106,7 @@ This book may be out of date or wrong in places, and rules differ between states
 ## Credit and licence
 
 - **Original work:** *高性价比人生指南* (How To Live Better) by [eternity4719](https://github.com/eternity4719), <https://github.com/eternity4719/HowToLiveBetter>, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Source version:** the chapters translated so far are based on the original's commit [`2e42ee1`](https://github.com/eternity4719/HowToLiveBetter/tree/2e42ee1) (9 December 2026). The original is updated often, so it may have changed since. [TRANSLATOR-NOTES.md](TRANSLATOR-NOTES.md) records the source version for each chapter.
+- **Source version:** chapters 1 to 19 are based on the original's commit [`2e42ee1`](https://github.com/eternity4719/HowToLiveBetter/tree/2e42ee1) (9 December 2026), and chapter 20 on commit [`c19aac9`](https://github.com/eternity4719/HowToLiveBetter/tree/c19aac9) (21 December 2026). The original is updated often, so it may have changed since. [TRANSLATOR-NOTES.md](TRANSLATOR-NOTES.md) records the source version for each chapter.
 - **Changes made:** translated from Chinese into Australian English; Chinese laws, agencies, prices, contact numbers and population statistics replaced with Australian equivalents, or kept and labelled as China's where no Australian figure exists; highlighted **Note (Australia)** boxes added where Australia has no equivalent; links to files not yet translated point to the original repository. The research evidence and sources are kept as in the original. See [TRANSLATOR-NOTES.md](TRANSLATOR-NOTES.md) for the details.
 - **No endorsement:** this is an unofficial translation and adaptation. eternity4719 did not make, review or approve it, and nothing here should be read as their endorsement of this edition or of anyone who uses it. Where this edition and the Chinese original differ, the original is the author's own text.
 - **Licence:** this adaptation is released under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full licence text, including its disclaimer of warranties, is in [LICENSE](LICENSE). No extra terms or technical restrictions are added.
