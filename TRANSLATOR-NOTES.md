@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 31 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 32 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -457,6 +457,20 @@ Translated from commit `c19aac9`. Almost every item rests on a Chinese law or sc
 - **Overseas work (items 14, 15)**: the title of item 14 changes, because we found no licensing scheme for companies that send Australians overseas (Note). China's foreign exchange limit is kept as a comparison (Note).
 - **Starting out (item 16)**: the title changes. Self-Employment Assistance replaces China's half-interest loan (Note).
 - **Graduate programs (item 17)**: the title changes. Degree age limits replace China's "fresh graduate" status (Note).
+
+## Items in chapter 32 where the Australian picture differs most
+
+Translated from commit `c19aac9`. The reader changes: the original is for Chinese students going overseas, this edition is for people in Australia going overseas. US, UK and Canadian rules are kept and updated to December 2026. These rules change often; recheck every item when updating.
+
+- **Recognition of degrees (items 1, 9, 10)**: the titles change. China's CSCSE list, timing and extra-check notices are replaced by registration bodies, universities and employers, assessment services, and each country's own register of schools (Notes). The federal assessment service closes to new applications on 24 December 2026 and Victoria's unit has been closed since June 2025: **recheck item 9 first**. The original's note on Chinese-foreign joint programs is left out.
+- **US four-year rule (item 2)**: the title changes. The original had the rule on hold; it was vacated on 16 November 2026. The government could appeal until about 15 January 2027.
+- **Work hours and study status (items 3, 4)**: kept. A Note adds that Australians don't need to apply for a visa to study in New Zealand.
+- **Address changes (item 5)**: the title adds the ATO overseas travel notification for people with HELP debts.
+- **Study warnings (item 6)**: the title changes. Smartraveller replaces China's Ministry of Education warnings, which are kept as a comparison (Note).
+- **Health cover (item 7)**: the title changes. OSHC is kept for student visa holders in Australia, and cover for Australians going overseas is added.
+- **UK costs (item 8)**: a Note adds OS-HELP and FEE-HELP limits and New Zealand's local fees for Australians. The Graduate visa change on 1 January 2027 is added.
+- **OPT (item 11)**: a Note adds the E-3 visa for Australians. The US$70,000 fee was still a proposal at last check.
+- **Canada (item 12)**: the 2027 cap is added, and letters issued in 2026 run out on 31 December 2026.
 
 ## Open decisions for later chapters
 
