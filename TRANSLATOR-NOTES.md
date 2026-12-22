@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 19 translated from commit `2e42ee1` (9 December 2026), chapter 20 from commit `c19aac9` (21 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 20 and 21 from commit `c19aac9` (21 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -287,6 +287,21 @@ Translated from commit `c19aac9`, because the original corrected items 4, 6, 7, 
 - **Walkers (item 15)**: not banned in Australia; the 2013 mandatory standard and ACCC injury figure are used.
 - **Vitamin D (item 16)**: the original says all babies; Australian advice is targeted at babies at risk, so the title and "In plain words" were changed and a Note explains.
 - **Hot water (item 17)**: Victoria's 50°C bathroom limit, the 5 August 1998 cut-off and tempering valves are added.
+
+## Items in chapter 21 where the Australian picture differs most
+
+Translated from commit `c19aac9`. The chapter is rewritten for people who live in Australia and travel overseas. Chinese rules move to the Benefit field (as a comparison) and the Sources. Victoria is the example state.
+
+- **Travel warnings and consular help (items 1, 2, 3, 11)**: Smartraveller's four levels, the Consular Emergency Centre, DFAT's 2025-26 figures and its limits on help replace China's alerts, 12308 hotline and consular regulations. A Note in item 1 says we found no Australian match for border officials talking people out of travel.
+- **Insurance (item 4)**: a Note covers the 11 reciprocal health care agreements.
+- **Job scams (item 5)**: Smartraveller's warnings on scam centres. China's 6-month to 3-year exit ban has no equivalent (Note on passport refusal and cancellation).
+- **Cash (item 6)**: the title and main text change to AUSTRAC's A$10,000 reporting rule. China's yearly withdrawal cap and foreign cash permit have no equivalent (Note).
+- **Passports (item 7)**: Australian Passport Office rules and 2026 fees.
+- **Driving (item 8)**: reversed. Australia joined the 1949 convention, so real permits exist (AAA and clubs such as RACV). A Note keeps the original's point about mainland China.
+- **Visa help and invitations (items 9, 10)**: the OMARA register, Migration Act ss 234 and 280 to 282, and Sponsored Family bonds replace China's agency filing system and fines. A Note says the register doesn't cover other countries' visas.
+- **Medicines (item 12)**: Japan's and Singapore's rules are kept; PBS export rules and the 3-month limit for entering Australia are added.
+- **Food at the border (item 13)**: DAFF's rules replace China's banned list. DAFF pages gave different maximum on-the-spot fines (A$6,260 on an older page, A$6,600 on newer ones); the newer figure is used, with a caution that penalty units rose on 1 July 2026.
+- **Pages that couldn't be opened**: Smartraveller's Consular Services Charter and its medicines page. Other Smartraveller, embassy and agency pages were used instead.
 
 ## Open decisions for later chapters
 
