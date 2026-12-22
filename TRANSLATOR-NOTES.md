@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 29 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 30 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -421,6 +421,26 @@ Translated from commit `c19aac9`. The research is kept as in the original. Victo
 - **Deadlines (item 12)**: a list of short time limits that shouldn't be put off is added, taken from chapters 10, 19 and 25. An Australian funeral livestream scam is added.
 - **Debt and suicide (item 13)**: the title changes, and help with the debt comes first. For safety, the length of insurers' suicide exclusion periods (China's and Australia's) is deliberately left out, and so is the link to an insurer's page that states it. Don't add them back. WorkSafe's rule on self-inflicted injury replaces China's work injury rule, with a note for bereaved families.
 - **Trauma (item 14)**: the ABS 2020-2022 PTSD figure and the Australian PTSD guidelines are added. The guidelines are cited through the Australian Psychological Society's 2021 summary, because we couldn't open the guideline itself.
+
+## Items in chapter 30 where the Australian picture differs most
+
+Translated from commit `c19aac9`. The research is kept as in the original. Victoria is the example state.
+
+- **Bullying (item 3)**: China's formal ruling process becomes the Victorian department's 2 school day response rule, its complaint steps and eSafety (Note).
+- **Eyes (items 4, 6, 9, 12)**: QUT and Optometry Australia advice, the approved 0.01% atropine product, the TGA's 2025 advertising permission for lenses, Medicare eye tests and Glasses for Kids are added. Optometrists do the test with drops here, not hospitals.
+- **Screens (item 5)**: the title uses Australia's limits (none under 2, 1 hour from 2 to 5, 2 hours from 5 to 17). China's tighter limits, set to protect eyesight, are kept in the text (Note).
+- **School health checks (item 7)**: the title changes. China's yearly check has no Australian equivalent, so the item covers the Prep health questionnaire and what parents can check (Note). The scoliosis brochure is cited from a school's copy.
+- **Depression (item 8)**: the title changes. The RACGP doesn't recommend screening all teenagers, unlike the US (Note). ABS 2025 suicide figures are preliminary; update them.
+- **Sleep, homework and PE (item 10)**: Australian guidelines and Victorian PE minutes. No Australian rule was found on school start times, tutoring hours, ranking students or gaming hours (Note).
+- **Time off school (item 11)**: the title changes. China's year off with a guaranteed place becomes a modified timetable, Virtual School Victoria and VCE Interrupted Studies (Note). The handbook used is for 2026.
+- **Sealants (item 13)**: the Child Dental Benefits Schedule and Smile Squad are added. The average fee is from 2022.
+- **Coming out (item 15)**: Writing Themselves In 4 (2019 survey) and Victoria's ban on change or suppression practices are added.
+- **Hitting (item 16)**: physical punishment by parents is still partly lawful in Victoria (Note). Check for law reform when updating.
+- **Parenting courses (item 17)**: Triple P Online is named because it's government funded. Parentline Victoria was due to close on 16 October 2025, so its number is left out.
+- **Locked programs (item 18)**: the Chinese cases are kept. The WA inquiry into the Esther Foundation is added, worded as allegations made in evidence.
+- **Child sexual abuse (item 19)**: Australian Child Maltreatment Study figures, Victorian services and the failure to disclose offence replace China's compulsory reporting system (Note).
+- **Riding (item 20)**: the title changes. Victoria has no minimum age for bikes or legal e-bikes, and parents aren't automatically liable (Note). E-bike laws were changing in 2026; check them when updating.
+- **Concussion (item 21)**: the Australian Institute of Sport's 14-day and 21-day rules and the Royal Children's Hospital's emergency signs are added.
 
 ## Open decisions for later chapters
 
