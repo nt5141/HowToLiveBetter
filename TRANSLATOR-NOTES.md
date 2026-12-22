@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 23 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 24 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -333,6 +333,22 @@ Translated from commit `c19aac9`. The research items (2, 7, 14 to 19) are kept a
 - **Licences, shortages and pay (items 11, 12)**: Energy Safe Victoria, award rates, the 2026 Occupation Shortage List and ABS earnings. The original gave no pay by trade because China's data has none; Australia's occupation profiles do.
 - **Professional titles (items 20 to 23)**: China's 27 title series have no equivalent (Notes). The items now cover occupational registration, accounting credentials and BAS agent registration, false documents and contract cheating, and award classifications.
 - **Master's and PhD (items 24, 25)**: 2026 full fees, FEE-HELP, the 2025 Graduate Outcomes Survey and 2027 RTP stipends are added. China's crisis line is replaced by Lifeline.
+
+## Items in chapter 24 where the Australian picture differs most
+
+Translated from commit `c19aac9`. Almost every item rests on a Chinese health system rule, so the main text was rewritten around Medicare, public hospitals, the PBS and private insurance, with Victoria as the example state. The Chinese rules move to the Benefit field (as a comparison) and the Sources.
+
+- **Referrals and costs (items 1, 2, 3)**: China's carried-over deductibles, payment rates by hospital level and reserved appointments become GP referrals, bulk billing, Medicare Urgent Care Clinics and public specialist clinics. Notes cover deductibles and ticket touts. The health department says an unreferred visit is billed at a lower Medicare item; my.gov.au says Medicare won't cover it. Item 1 gives both.
+- **Travelling for treatment (item 4)**: VPTAS and ambulance cover replace China's cross-province registration. We couldn't find the current VPTAS rates, so the text gives the phone number.
+- **Records and disputes (items 5, 6)**: the Health Records Act, freedom of information, the duty of candour and the Health Complaints Commissioner. Sealing of records has no equivalent (Note). The $43 fee is our own calculation from the 2024 fee rules (2.5 fee units) and the 2026-27 fee unit ($17.27). Monash Health's form gives two application fees ($34.50 and $33.60); the one it marks as effective 1 July 2026 is used.
+- **Emergency departments (items 7, 8)**: the five-category Australasian Triage Scale replaces China's four levels. No Australian match was found for China's emergency aid fund (Note). The Note also says we found no official Victorian page stating outright that emergency care can't be refused over money.
+- **Injury assessment (item 9)**: TAC, WorkCover and Wrongs Act thresholds replace China's ten grades.
+- **Disability (item 10)**: the title changes, because Australia has no single disability certificate (Note).
+- **Thanking staff (item 11)**: the Medical Board's code and a Victorian hospital's gift procedure. China bans gifts; here small ones are usually fine, so the advice is softer.
+- **Dental implants (item 12)**: Australian prices come from the 2022 ADA fee survey (through CHOICE) and one Melbourne clinic's own guide. There's no price cap (Note).
+- **Medicines (item 13)**: PBS scripts at community pharmacies, shortages and access schemes replace China's "dual-channel" pharmacies.
+- **Telehealth (item 14)**: Medicare's 12-month rule and MyMedicare. Australia doesn't ban a first consultation by telehealth (Note).
+- **Bills (item 15)**: reframed around private patients, because public patients normally get no bill for treatment.
 
 ## Open decisions for later chapters
 
