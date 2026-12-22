@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 28 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 29 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -406,6 +406,21 @@ Translated from commit `c19aac9`. The research is kept as in the original. Victo
 - **Sex hormones (item 7)**: the AusPATH 2024 monitoring schedule and Victorian services are added.
 - **Aligners (item 9)**: the Australian Dental Association's 2025 policy is added. CHOICE's prices are from 2020.
 - **Skin lighteners (item 10)**: the title changes, because no matching registration number was found for ordinary cosmetics (Note). TGA hydroquinone rules and the Minamata Convention are used. No Australian figures for mercury in creams were found.
+
+## Items in chapter 29 where the Australian picture differs most
+
+Translated from commit `c19aac9`. The research is kept as in the original. Victoria is the example state.
+
+- **Crisis lines**: a crisis box is added at the top. China's 12356 and 12355 lines become Lifeline, the Suicide Call Back Service, Beyond Blue, 13YARN and Kids Helpline (Note in item 11).
+- **Job loss (item 3)**: unemployment insurance and health insurance contributions become JobSeeker and Medicare (Note).
+- **Suicide, accident and homicide bereavement (item 4)**: StandBy, Support After Suicide, Thirrili, the Victims of Crime Helpline and Amber Community are added. The original suggests 12356 or a clinic.
+- **Living alone (item 6)**: China's visiting lists become Telecross, the Aged Care Volunteer Visitors Scheme and Personal Alert Victoria (Note). The original compares CPR survival of 16.1% and 3.9% as with and without a bystander. Section 13, item 1 of the original now says those figures can't be compared that way, so they're left out here.
+- **Children (item 7)**: Raising Children Network advice is added beside the American Academy of Pediatrics.
+- **Grief treatment (items 8, 9)**: Better Access rules from 1 November 2025 (10 sessions, plan from the MyMedicare practice or usual GP). Grief Australia is free for Victorians. Griefline became part of SANE in 2026; check its hours when updating.
+- **Separation (item 10)**: the title changes. Medicare doesn't lapse on divorce (Note), so the item covers getting your own card and keeping hospital waiting periods.
+- **Deadlines (item 12)**: a list of short time limits that shouldn't be put off is added, taken from chapters 10, 19 and 25. An Australian funeral livestream scam is added.
+- **Debt and suicide (item 13)**: the title changes, and help with the debt comes first. For safety, the length of insurers' suicide exclusion periods (China's and Australia's) is deliberately left out, and so is the link to an insurer's page that states it. Don't add them back. WorkSafe's rule on self-inflicted injury replaces China's work injury rule, with a note for bereaved families.
+- **Trauma (item 14)**: the ABS 2020-2022 PTSD figure and the Australian PTSD guidelines are added. The guidelines are cited through the Australian Psychological Society's 2021 summary, because we couldn't open the guideline itself.
 
 ## Open decisions for later chapters
 
