@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 32 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 33 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -471,6 +471,20 @@ Translated from commit `c19aac9`. The reader changes: the original is for Chines
 - **UK costs (item 8)**: a Note adds OS-HELP and FEE-HELP limits and New Zealand's local fees for Australians. The Graduate visa change on 1 January 2027 is added.
 - **OPT (item 11)**: a Note adds the E-3 visa for Australians. The US$70,000 fee was still a proposal at last check.
 - **Canada (item 12)**: the 2027 cap is added, and letters issued in 2026 run out on 31 December 2026.
+
+## Items in chapter 33 where the Australian picture differs most
+
+Translated from commit `c19aac9`, with Victoria as the example state. The medical research is kept; almost all the legal and payment items are rewritten.
+
+- **Emergency and hospital care (items 1, 16, 21)**: 000 replaces 120. NSW and Queensland spinal services, the 2026 stroke care standard and the Continence Aids Payment Scheme ($739.40 in 2026–27) are added.
+- **Compulsory treatment (item 3)**: the title changes. Victoria's four tests, 28-day limit and Mental Health Tribunal replace China's two grounds for admission.
+- **Health ads (item 6)**: Ahpra and TGA rules replace China's Advertising Law.
+- **Supports (items 7 to 9)**: the titles change. The NDIS, TAC, WorkCover, My Aged Care and the Victorian Aids and Equipment Program replace the disability certificate and subsidies (Note). **The NDIS and Thriving Kids are changing until 2028: recheck items 7 and 8 first** (1 February 2027 and 1 January 2028).
+- **Work (items 10, 20)**: the titles change. Australia has no quota or levy (Note), so the advice is about whether to tell an employer. Complaint paths, the 21-day limit and the October 2024 costs rules replace China's. The Disability Discrimination Act was still under review.
+- **Tax and cars (item 11)**: the title changes. There's no income tax cut for disability (Note). The conditions for Victoria's motor vehicle duty exemption couldn't be checked.
+- **Access and school (items 12 to 14)**: the Disability Discrimination Act, Victorian travel passes, VCAA exam arrangements and Virtual School Victoria replace the Chinese rules. We didn't find a confirmed fine for refusing a guide dog in Victoria, so none is given.
+- **Driving (item 15)**: the title changes. Medical Review and licence conditions replace China's C5 licence.
+- **Decision-making (items 18, 19)**: the titles change. VCAT orders replace court findings. There's no automatic guardian and we found no rule making guardians pay for harm the person causes (Note).
 
 ## Open decisions for later chapters
 
