@@ -68,7 +68,7 @@ You don't have to do everything. It's a menu, not a to-do list: pick one or two 
 | 25 | [What to do after someone dies](book/25-what-to-do-after-someone-dies.md) | Translated |
 | 26 | [Building a website or platform](book/26-building-a-website-or-platform.md) | Translated |
 | 27 | [Pregnancy and birth](book/27-pregnancy-and-birth.md) | Translated |
-| 28 | Don't wreck your body for your looks | Not yet translated |
+| 28 | [Don't wreck your body for your looks](book/28-dont-wreck-your-body-for-your-looks.md) | Translated |
 | 29 | After a major blow | Not yet translated |
 | 30 | School-age children | Not yet translated |
 | 31 | Paths after 18 | Not yet translated |
@@ -106,7 +106,7 @@ This book may be out of date or wrong in places, and rules differ between states
 ## Credit and licence
 
 - **Original work:** *高性价比人生指南* (How To Live Better) by [eternity4719](https://github.com/eternity4719), <https://github.com/eternity4719/HowToLiveBetter>, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Source version:** chapters 1 to 12 and 14 to 19 are based on the original's commit [`2e42ee1`](https://github.com/eternity4719/HowToLiveBetter/tree/2e42ee1) (9 December 2026), and chapters 13 and 20 to 27 on commit [`c19aac9`](https://github.com/eternity4719/HowToLiveBetter/tree/c19aac9) (21 December 2026). The original is updated often, so it may have changed since. [TRANSLATOR-NOTES.md](TRANSLATOR-NOTES.md) records the source version for each chapter.
+- **Source version:** chapters 1 to 12 and 14 to 19 are based on the original's commit [`2e42ee1`](https://github.com/eternity4719/HowToLiveBetter/tree/2e42ee1) (9 December 2026), and chapters 13 and 20 to 28 on commit [`c19aac9`](https://github.com/eternity4719/HowToLiveBetter/tree/c19aac9) (21 December 2026). The original is updated often, so it may have changed since. [TRANSLATOR-NOTES.md](TRANSLATOR-NOTES.md) records the source version for each chapter.
 - **Changes made:** translated from Chinese into Australian English; Chinese laws, agencies, prices, contact numbers and population statistics replaced with Australian equivalents, or kept and labelled as China's where no Australian figure exists; highlighted **Note (Australia)** boxes added where Australia has no equivalent; links to files not yet translated point to the original repository. The research evidence and sources are kept as in the original. See [TRANSLATOR-NOTES.md](TRANSLATOR-NOTES.md) for the details.
 - **No endorsement:** this is an unofficial translation and adaptation. eternity4719 did not make, review or approve it, and nothing here should be read as their endorsement of this edition or of anyone who uses it. Where this edition and the Chinese original differ, the original is the author's own text.
 - **Licence:** this adaptation is released under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The full licence text, including its disclaimer of warranties, is in [LICENSE](LICENSE). No extra terms or technical restrictions are added.
