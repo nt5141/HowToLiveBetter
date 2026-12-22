@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 25 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 26 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -361,6 +361,19 @@ Translated from commit `c19aac9`. Every item rests on a Chinese rule, so the mai
 - **Accounts (item 10)**: the title changes, because relatives have no general legal right to a dead person's data (Note). The status of reform comes from a September 2026 law firm summary.
 - **Debts (item 11)**: the title changes, because nobody has to give up an inheritance to avoid debts. Disclaiming is in a Note.
 - **Probate (item 12)**: bank limits, survivorship and small estates replace China's 50,000 yuan rule and notaries (Note). The court's 2026-27 fee list couldn't be opened, so filing fees come from a third-party calculator that cites it.
+
+## Items in chapter 26 where the Australian picture differs most
+
+Translated from commit `c19aac9`. Almost every item rests on a Chinese licence, filing or platform duty, so the main text was rewritten around national Australian law, with Victoria as the example state for defamation and contracts with children. The Chinese rules move to the Benefit field (as a comparison) and the Sources. The cost tags are the original's, so items 2 and 3 keep `money=high`, which reflects China's licences; the Cost line explains this. The original's companion article on Chinese licences (`docs/`) isn't translated and is linked in Chinese.
+
+- **Payments (item 1)**: AFSL rules for non-cash payment facilities and AUSTRAC registration replace China's payment licence. No official page gives a simple answer for small marketplaces, so the text says to get advice. The payments licensing bills were still drafts in the latest sources found (October 2026).
+- **Licences and filing (items 2, 3, 4)**: the titles change, because Australia has no website licence, livestream permit or ICP filing (Notes). Trade licences, the broadcasting exclusion, the streaming content rules and .au domain eligibility are used instead.
+- **Marketplaces (item 5)**: the Sharing Economy Reporting Regime and ACCC product safety guidance replace China's seller verification and quarterly tax reports (Note).
+- **User content (item 6)**: the Online Safety Act, the digital duty of care (Act No. 117 of 2026, starts 2 December 2027) and Victoria's defamation defence. Law firm summaries describe the change from 48 to 24 hours as the time to comply with a removal notice. The Acts show it's the time to act on a user's complaint, so the text follows the Acts. The $109.2 million figure for codes and standards is our own calculation.
+- **Identity and age (items 7, 8)**: the titles change. Australia has no real-name rule or gift age bands (Notes); the social media minimum age applies instead. The start date of the doubled $99 million penalty wasn't confirmed.
+- **Copyright (item 9)**: the title changes, because the safe harbour leaves out ordinary platforms. The Redbubble case replaces China's 15-day process (Note).
+- **Data (items 10, 12)**: APP 8 and the Notifiable Data Breaches scheme replace China's export thresholds and 4-hour reports.
+- **Subscriptions (item 13)**: the Unfair Trading Practices Act 2026, from 1 July 2027. Reminder rules hadn't been made in the sources found.
 
 ## Open decisions for later chapters
 
