@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 24 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 25 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -349,6 +349,18 @@ Translated from commit `c19aac9`. Almost every item rests on a Chinese health sy
 - **Medicines (item 13)**: PBS scripts at community pharmacies, shortages and access schemes replace China's "dual-channel" pharmacies.
 - **Telehealth (item 14)**: Medicare's 12-month rule and MyMedicare. Australia doesn't ban a first consultation by telehealth (Note).
 - **Bills (item 15)**: reframed around private patients, because public patients normally get no bill for treatment.
+
+## Items in chapter 25 where the Australian picture differs most
+
+Translated from commit `c19aac9`. Every item rests on a Chinese rule, so the main text was rewritten around Australian ones, with Victoria as the example state. The Chinese rules and cases move to the Benefit field (as a comparison) and the Sources. The cost tags are the original's, so `money=0` reflects the original's paperwork costs; the Cost line gives the Australian fees.
+
+- **Deaths and certificates (items 1, 2, 5)**: 000 and the coroner replace China's police reporting; the doctor's 48-hour notice and the BDM certificate replace China's single death certificate. Cancelling household registration becomes registering the death and telling agencies (Note).
+- **Body and autopsy (items 3, 4)**: no funeral home monopoly (Note). The 48-hour limits in Victoria apply to objections and appeals, not to the autopsy itself. Sealing medical records has no match we found (Note). The request process comes from the Coroners Court's 2017 guide.
+- **Funeral prices (items 6, 7, 8)**: Victoria's price list rules (1 August 2025 and 26 May 2026), ACCC cases and the public register replace China's regulated basic services and agent filing (Notes). Consumer Affairs Victoria's pages give different maximum penalties for price list breaches, so no figure is given.
+- **Money (item 9)**: super death benefits, Centrelink, TAC and unclaimed money replace the housing provident fund and survivor benefits (Note).
+- **Accounts (item 10)**: the title changes, because relatives have no general legal right to a dead person's data (Note). The status of reform comes from a September 2026 law firm summary.
+- **Debts (item 11)**: the title changes, because nobody has to give up an inheritance to avoid debts. Disclaiming is in a Note.
+- **Probate (item 12)**: bank limits, survivorship and small estates replace China's 50,000 yuan rule and notaries (Note). The court's 2026-27 fee list couldn't be opened, so filing fees come from a third-party calculator that cites it.
 
 ## Open decisions for later chapters
 
