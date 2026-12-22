@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 27 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 28 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -392,6 +392,20 @@ Translated from commit `c19aac9`, because the original corrected several items a
 - **Flu vaccine (item 18)**: free in pregnancy, so the original's advice on choosing a brand moves to a Note. Whooping cough and RSV vaccines are mentioned.
 - **Birth spacing (item 20)**: the RACGP only advises against gaps under 6 months; the Royal Women's Hospital says 18 months after a caesarean. The original's 18 months and WHO's two years are kept.
 - ***Listeria* (item 21)**: FSANZ is stricter on leftovers (within a day) and soft cheeses (Note). National case numbers are from 2011 to 2015, the latest in the national guideline.
+
+## Items in chapter 28 where the Australian picture differs most
+
+Translated from commit `c19aac9`. The research is kept as in the original. Victoria is the example state.
+
+- **Eating disorders (item 1)**: Butterfly, Eating Disorders Victoria and the Medicare eating disorder plan are added, with a caution that driven exercise can be a warning sign too.
+- **Who can do cosmetic procedures (item 2)**: the title changes. China's clinic licence and lead doctor check become the Ahpra register, prescription rules, the Medical Board's 2023 cosmetic surgery guidelines and the September 2025 guidelines for other practitioners (Note). The guidelines require an accredited facility, but a Board FAQ says that was deferred (announced 29 June 2023). We couldn't confirm the current position, and the text says so.
+- **Fillers (item 3)**: advice to call 000 for vision changes or stroke signs is added.
+- **Hidden drugs (item 4)**: a TGA alert is added beside China's ban.
+- **Steroids (item 5)**: Victorian possession penalties come from a law firm's summary and the 2026-27 penalty unit. The import permit rule is from the TGA.
+- **Weight-loss medicine (item 6)**: Australian BMI cut-offs, telehealth rules, the compounding ban and fake Ozempic pens replace China's sale rules (kept as a comparison). Wegovy wasn't on the PBS for weight loss in December 2026; check this again when updating.
+- **Sex hormones (item 7)**: the AusPATH 2024 monitoring schedule and Victorian services are added.
+- **Aligners (item 9)**: the Australian Dental Association's 2025 policy is added. CHOICE's prices are from 2020.
+- **Skin lighteners (item 10)**: the title changes, because no matching registration number was found for ordinary cosmetics (Note). TGA hydroquinone rules and the Minamata Convention are used. No Australian figures for mercury in creams were found.
 
 ## Open decisions for later chapters
 
