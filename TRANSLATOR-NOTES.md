@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 30 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 31 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -441,6 +441,22 @@ Translated from commit `c19aac9`. The research is kept as in the original. Victo
 - **Child sexual abuse (item 19)**: Australian Child Maltreatment Study figures, Victorian services and the failure to disclose offence replace China's compulsory reporting system (Note).
 - **Riding (item 20)**: the title changes. Victoria has no minimum age for bikes or legal e-bikes, and parents aren't automatically liable (Note). E-bike laws were changing in 2026; check them when updating.
 - **Concussion (item 21)**: the Australian Institute of Sport's 14-day and 21-day rules and the Royal Children's Hospital's emergency signs are added.
+
+## Items in chapter 31 where the Australian picture differs most
+
+Translated from commit `c19aac9`. Almost every item rests on a Chinese law or scheme, so the main text was rewritten around the closest Australian path, and the Chinese rules are kept as a short comparison in the Benefit field. Victoria is the example state. Pay, intake dates and entry rules change yearly; recheck them when updating.
+
+- **Entry rules (item 1)**: the twelve paths are Australian ones, not a one-to-one match with China's twelve.
+- **Military service (items 2, 3)**: the titles change. China's compulsory registration becomes compulsory enrolment to vote (Note), and its penalties for refusing service become the Defence Force Discipline Act's absence without leave offence (Note). We found no public page on how a full-time member leaves before the minimum period ends.
+- **Defence study, leaving and money (items 4 to 6)**: the titles change. ADFA and Defence University Sponsorship replace tuition refunds; DVA support replaces government job placement (Note); 16.4% super, DHOAS and tax-free Reserve pay replace discharge pay, service years and tax cuts (Note). ADF pay is from Determination No. 14 of 2026 (5 November 2026).
+- **Public service and teaching (items 7, 8)**: the titles change. Year 12 and apprenticeship programs replace rural service quotas (Note); Victoria's teacher incentives replace the special-post scheme (Note). The Career Starter salary is from the 2026 intake.
+- **Frontline jobs (item 9)**: Victoria Police is added beside Fire Rescue Victoria.
+- **Later study (item 10)**: Open Universities Australia, TEQSA's register and My eQuals replace self-study exams and CHSI (Note).
+- **No employer, and gig work (items 11, 12)**: self-funded super replaces self-paid social insurance (Note). The Fair Work Commission's delivery order (17 August 2026) replaces China's injury pilot. Rates rise each 1 January.
+- **Bonded study (item 13)**: the Bonded Medical Program and Commonwealth Teaching Scholarships (Note). Round 4 closes on 15 January 2027; the repayment rules are cited from the round 3 guidelines.
+- **Overseas work (items 14, 15)**: the title of item 14 changes, because we found no licensing scheme for companies that send Australians overseas (Note). China's foreign exchange limit is kept as a comparison (Note).
+- **Starting out (item 16)**: the title changes. Self-Employment Assistance replaces China's half-interest loan (Note).
+- **Graduate programs (item 17)**: the title changes. Degree age limits replace China's "fresh graduate" status (Note).
 
 ## Open decisions for later chapters
 
