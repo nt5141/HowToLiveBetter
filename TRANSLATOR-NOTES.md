@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 22 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 23 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -317,6 +317,22 @@ Translated from commit `c19aac9`. The research items (6 to 13) are kept as in th
 - **Company (item 9)**: HILDA isolation and loneliness figures (2002 to 2023) are added.
 - **Alcohol and hot water (item 11)**: the 2015-2024 Australian study of bath and hot tub drownings is added beside the Finnish and Japanese data.
 - **Helmets (item 12)**: Victorian helmet law and resort policies are added. The bicycle fine amount wasn't found on an official page, so only the e-scooter fine is given.
+
+## Items in chapter 23 where the Australian picture differs most
+
+Translated from commit `c19aac9`. The research items (2, 7, 14 to 19) are kept as in the original. The rest were rewritten around Australian rules, with Victoria as the example state.
+
+- **Leaving school and child work (item 1)**: Victoria's leaving age of 17, the Year 10 rule, the 25-hour rule and child employment licences (under 15) replace China's ban on hiring under 16. A Note says there's no single national age.
+- **Education levels (item 3)**: ABS Education and Work, May 2025, replaces China's census in the title. The point changes: a degree is a minority qualification overall but held by nearly half of those aged 25 to 34.
+- **Help with costs (item 4)**: Free TAFE, 2027 student contributions, HECS-HELP (2026-27 threshold $69,528) and student payments. The Prac Payment page gave $331.65 a week, which matches an older Austudy rate, so the text says "a little over $330".
+- **Without an ATAR (item 5)**: the VCE Vocational Major, VTAC pathways and Grattan's 2019 report. China's rule protecting vocational graduates from employer conditions has no match we found (Note).
+- **Returns (items 6, 7, 24)**: Leigh (2025) is added beside the Chinese, global and UK studies. Item 6 has a made-up worked example, labelled as such.
+- **Checking a course (item 8)**: training.gov.au, USI transcripts and TEQSA replace China's catalogue and certificate lookup. ASQA's own media releases couldn't be opened, so its totals come from a trade news site.
+- **Subsidies (item 9)**: Free TAFE, the Key Apprenticeship Program and apprentice loans. The $2,500 payment for other priority trades in 2027 comes from a news report.
+- **Automation (item 10)**: Jobs and Skills Australia's 2025 generative AI study is added.
+- **Licences, shortages and pay (items 11, 12)**: Energy Safe Victoria, award rates, the 2026 Occupation Shortage List and ABS earnings. The original gave no pay by trade because China's data has none; Australia's occupation profiles do.
+- **Professional titles (items 20 to 23)**: China's 27 title series have no equivalent (Notes). The items now cover occupational registration, accounting credentials and BAS agent registration, false documents and contract cheating, and award classifications.
+- **Master's and PhD (items 24, 25)**: 2026 full fees, FEE-HELP, the 2025 Graduate Outcomes Survey and 2027 RTP stipends are added. China's crisis line is replaced by Lifeline.
 
 ## Open decisions for later chapters
 
