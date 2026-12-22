@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 33 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 34 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -485,6 +485,19 @@ Translated from commit `c19aac9`, with Victoria as the example state. The medica
 - **Access and school (items 12 to 14)**: the Disability Discrimination Act, Victorian travel passes, VCAA exam arrangements and Virtual School Victoria replace the Chinese rules. We didn't find a confirmed fine for refusing a guide dog in Victoria, so none is given.
 - **Driving (item 15)**: the title changes. Medical Review and licence conditions replace China's C5 licence.
 - **Decision-making (items 18, 19)**: the titles change. VCAT orders replace court findings. There's no automatic guardian and we found no rule making guardians pay for harm the person causes (Note).
+
+## Items in chapter 34 where the Australian picture differs most
+
+Translated from commit `c19aac9`. The trials, reviews and US figures are kept; Chinese label notices are replaced with Australian advice and kept as a comparison.
+
+- **Paracetamol (item 1)**: the limit is 4 g in 24 hours, not China's 2 g. Australian poisoning figures, the February 2025 pack sizes and 13 11 26 are added. The Note also covers andrographis, which can't be used in new listed medicines since 17 September 2026; recheck recalls.
+- **Children (items 2, 4)**: the title of item 4 changes, because Australia's age limit for cough and cold medicines is 6, not 2. We couldn't confirm the Australian status of nimesulide and metamizole, so item 2 treats them as medicines brought from overseas (Note). The TGA was consulting in 2026 on a minimum age of 6 for older antihistamines.
+- **Pregnancy (item 5)**: the title adds "earlier in pregnancy, ask first". The Australian label wording has cut-offs at 6 months, not 20 weeks; the FDA's 20 weeks is kept as the stricter rule. The TGA's September 2025 statement on paracetamol is added.
+- **Reflux tablets (item 6)**: the title changes. The limit is 14 days (pantoprazole leaflet), not 7 days for omeprazole.
+- **Diarrhoea (item 8)**: the title changes. Loperamide isn't for children under 12 in Australia; the original says under 5.
+- **Old medicines (item 10)**: the title changes. Pharmacies (NatRUM) replace the hazardous waste bin (Note). The federal page showed funding only to 30 June 2026: recheck.
+- **Antibiotics and alcohol (item 11)**: the title changes. The Australian leaflet says 24 hours after metronidazole, and Australian Prescriber sees no hazard with cephalosporins. China's 7-day rule is kept and marked as disputed.
+- **Driving (item 12)**: the title adds sleep medicines. Victorian law covers impairment by any drug, unlike China's (Note).
 
 ## Open decisions for later chapters
 
