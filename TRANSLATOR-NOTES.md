@@ -2,7 +2,7 @@
 
 How the original Chinese text is adapted for Australian readers. Follow these rules for each new chapter so the chapters stay consistent.
 
-- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13, 20 and 21 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
+- Original: <https://github.com/eternity4719/HowToLiveBetter>. Chapters 1 to 12 and 14 to 19 translated from commit `2e42ee1` (9 December 2026), chapters 13 and 20 to 22 from commit `c19aac9` (21 December 2026; chapter 13 was first translated from `2e42ee1` and updated on 22 December 2026); Australian details checked in December 2026.
 - Licence: book text CC BY 4.0, which allows translation and adaptation with credit and a statement of changes. The code in the original (`tools/`, `skills/`, `index.html`) is MIT licensed and isn't used here.
 
 ## Source and files
@@ -303,6 +303,20 @@ Translated from commit `c19aac9`. The chapter is rewritten for people who live i
 - **Medicines (item 12)**: Japan's and Singapore's rules are kept; PBS export rules and the 3-month limit for entering Australia are added.
 - **Food at the border (item 13)**: DAFF's rules replace China's banned list. DAFF pages gave different maximum on-the-spot fines (A$6,260 on an older page, A$6,600 on newer ones); the newer figure is used, with a caution that penalty units rose on 1 July 2026.
 - **Pages that couldn't be opened**: Smartraveller's Consular Services Charter and its medicines page. Other Smartraveller, embassy and agency pages were used instead.
+
+## Items in chapter 22 where the Australian picture differs most
+
+Translated from commit `c19aac9`. The research items (6 to 13) are kept as in the original, with some Australian figures added. Items 1 to 5 were rewritten around Australian rules, with Victoria as the example state.
+
+- **Exits (item 1)**: Victoria's building regulator, the Victorian Liquor Commission's closure power and Fire Rescue Victoria's reporting line replace China's entertainment venue rules.
+- **Prices (item 2)**: Victorian businesses generally don't have to display prices, so the advice becomes "ask". ACCC total price and surcharge rules (including the end of card surcharges from 1 October 2026) and chargebacks are added. China's 12315 hotline has no on-the-spot equivalent (Note).
+- **Drugs (item 3)**: China's crime of letting others use drugs has no direct match found in Victoria (Note). Deemed possession (s 5), permitting trafficking or cultivation (s 72D), introducing (s 74) and use (s 75) are used. The Act itself couldn't be opened, so these rest on Victoria Legal Aid, The Law Handbook and two law firm pages.
+- **Spiking and vapes (item 4)**: Victoria's 2026 etomidate alert, s 41H of the Summary Offences Act and 2002-03 national estimates replace China's case. A Note covers pharmacy-only vapes and voluntary treatment.
+- **Escape rooms (item 5)**: the title changes, because China's ban on flats and deep basements has no equivalent (Note). Class 9b and the National Construction Code's exit door rule are used.
+- **Costs and support (items 6, 7, 13)**: Medicare mental health sessions, Australian MBSR course prices and U3A are added.
+- **Company (item 9)**: HILDA isolation and loneliness figures (2002 to 2023) are added.
+- **Alcohol and hot water (item 11)**: the 2015-2024 Australian study of bath and hot tub drownings is added beside the Finnish and Japanese data.
+- **Helmets (item 12)**: Victorian helmet law and resort policies are added. The bicycle fine amount wasn't found on an official page, so only the e-scooter fine is given.
 
 ## Open decisions for later chapters
 
